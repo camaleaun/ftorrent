@@ -181,7 +181,47 @@ Client area: 360×123 px. A Windows question window: question icon, "Are you sur
 
 A web page inside the main window. Without internet it shows a message that asks to check the connection. fTorrent does not have it.
 
+## Torrent Properties
+
+Client area: 453×538 px. Title: name of the torrent, then "Torrent Properties". Opened from the context menu of a torrent. Two tabs, General and Advanced (7, 8, size 439×489); OK (261, 504) and Cancel (359, 504), 88×26 each.
+
+### General
+
+| Control | Position (px) | Size (px) | Text or value | State |
+|---|---|---|---|---|
+| Group | 18, 36 | 417×154 | Trackers (separate tiers with an empty line) | |
+| Field, several lines, scroll | 27, 55 | 396×128 | one address per line | |
+| Group | 18, 191 | 417×105 | Bandwidth Settings | |
+| Text | 32, 212 | 312×15 | Maximum upload rate (kB/s): [0: default] | |
+| Field | 358, 206 | 65×23 | 0 | |
+| Text | 32, 240 | 312×15 | Maximum download rate (kB/s): [0: default] | |
+| Field | 358, 235 | 65×23 | 0 | |
+| Text | 32, 268 | 312×15 | Number of upload slots: [0: default] | |
+| Field | 358, 265 | 65×23 | 0 | |
+| Group | 18, 298 | 417×96 | Seeding Goal | |
+| Checkbox | 32, 319 | 320×15 | Override default settings | off |
+| Text | 32, 341 | 315×15 | Minimum ratio (%): | disabled |
+| Field | 358, 336 | 65×23 | 150 | disabled |
+| Text | 32, 368 | 310×15 | Minimum seeding time (minutes): | disabled |
+| Field | 358, 364 | 65×23 | 0 | disabled |
+| Group | 18, 396 | 417×66 | Other Settings | |
+| Checkbox | 32, 416 | 179×15 | Initial Seeding | off |
+| Checkbox | 32, 439 | 179×15 | Enable DHT | on |
+| Checkbox | 221, 415 | 179×15 | Peer Exchange | on |
+| Checkbox | 221, 439 | 179×15 | Local Peer Discovery | on |
+
+### Advanced
+
+| Control | Position (px) | Size (px) | Text or value | State |
+|---|---|---|---|---|
+| Group | 18, 36 | 417×154 | Web Seeds | |
+| Field, several lines, scroll | 27, 55 | 396×128 | | |
+| Group, cut at the bottom by the tab | 18, 191 | 417×332 | Run Program | |
+| Text | 32, 210 | 390×15 | Run this program when the download finishes: | |
+| Drop-down, can be typed in | 30, 231 | 354×23 | | |
+| Button | 389, 231 | 35×23 | ... | |
+| Text | 32, 263 | 382×221 | the commands and states of Preferences, Advanced > Run Program | |
 ## Still open
 
-- Properties of a torrent, Feeds with content, other messages and errors, and the History tab.
+- Feeds with content, other messages and errors, and the History tab.
 - Texts in pt-BR.
