@@ -2,6 +2,8 @@
 
 Observed on Windows 11 at 100% scale (96 DPI), right after installing, without torrents and without internet. Positions are in px, relative to the client area, which was 1424×690 px when the program opened. `<name>` stands for the program name.
 
+Icons and colours: [icons-colours.md](icons-colours.md).
+
 ## Regions
 
 Torrent list view:
@@ -55,9 +57,40 @@ General, Trackers, Peers, Pieces, Files, Speed, Logger, each with an icon. Gener
 
 From left to right: messages, an empty field, the DHT state ("DHT: 0 nodes (Login)"), download ("D: 0.0 kB/s T: 0 B"), upload ("U: 0.0 kB/s T: 268 B") and two small fields for icons.
 
+## With a torrent downloading
+
+Seen with one Linux image of 3.80 GB, for a few minutes.
+
+- The list shows, for example: Done "35.5%" over the progress bar, Status "Downloading", Seeds "36 (796)" and Peers "2 (303)" as connected and, in parentheses, the total known, Down Speed "11.1 MB/s", ETA "3m 12s", Ratio "0.000", Avail. "36.354". Empty values stay blank. The selected row has a light grey background.
+- Sidebar counts change at once: Torrents, Downloading and Active go to 1. Labels goes to 1 too.
+- Toolbar: remove, pause and stop become active; start stays disabled.
+- Status bar: DHT "146 nodes (Updating)", speed and total for each direction.
+
+| Tab | Content |
+|---|---|
+| General | Downloaded bar (which pieces are here, with a thin overall bar on top) and percentage; Availability bar and copies available; Transfer block |
+| Trackers | Name, Status, Update In, Seeds, Peers, Downloaded. DHT, Local Peer Discovery and Peer Exchange are listed first, in square brackets |
+| Peers | IP, Client, Flags, %, Down Speed, Up Speed, Reqs, Uploaded, Downloaded, Peer dl. |
+| Pieces | #, Size, # of Blocks, Blocks (bar), Completed, Availability, Mode ("fast", "slow"). Only pieces in progress |
+| Files | Path, Size, Done, %, # Pieces, Pieces (bar), Priority |
+| Speed | Show and Resolution lists, then the graph with the scale in kB/s, "Grid: 1 minute" and "Time (5 seconds step)" |
+
+### Context menu of a torrent
+
+While downloading (disabled items in italics):
+
+*Open*, Open Containing Folder, —, Copy Magnet URI, *Open URL in Browser*, —, Force Start, *Start*, Pause, Stop, —, Move Up Queue, Move Down Queue, Label >, —, Bandwidth Allocation >, —, Remove, Remove And >, —, *Force Re-Check*, Advanced >, —, Update Tracker, —, Properties
+
+| Submenu | Items |
+|---|---|
+| Label | New Label... |
+| Bandwidth Allocation | High, Normal (selected), Low, —, Set Download Limit >, Set Upload Limit > |
+| Set Download Limit, Set Upload Limit | Unlimited (selected), —, 25, 40, 45, 50, 55, 60, 75, 100, 150, 200, 250, 500, 750 and 1000 kB/s |
+| Remove And | Delete .torrent, Delete .torrent + Data, Delete Data |
+| Advanced | Reset Bans, Clear Peer List, Set Download Location..., Show Download Bar |
 ## Still open
 
-- The window with torrents: states, colours, progress bars and context menus.
-- Column widths, the other tabs, and the Feeds view.
+- Other torrent states (paused, stopped, seeding, finished, error) and several torrents at once.
+- Column widths, the Logger tab, and the Feeds view.
 - Preferences, 12 pages: General, UI Settings, Directories, Connection, Bandwidth, BitTorrent, Transfer Cap, Queueing, Scheduler, Web UI, Playback, Advanced. Captured, not described yet. Client area: 665×469 px.
 - Texts in pt-BR and drawings (`.svg`).

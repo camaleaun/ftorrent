@@ -12,7 +12,8 @@ Status: in progress.
 | Screen | File | State |
 |---|---|---|
 | Installer | [installer.md](installer.md) | described; drawings and pt-BR texts missing |
-| Main window | [main-window.md](main-window.md) | described without torrents |
+| Main window | [main-window.md](main-window.md) | described empty and while downloading |
+| Icons and colours | [icons-colours.md](icons-colours.md) | described; other states missing |
 | Preferences | | captured, not described yet |
 
 ## Size requirement
