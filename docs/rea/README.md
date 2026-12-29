@@ -13,7 +13,7 @@ Status: in progress.
 |---|---|---|
 | Installer | [installer.md](installer.md) | described; drawings and pt-BR texts missing |
 | Main window | [main-window.md](main-window.md) | described empty and while downloading |
-| Text keys | [text-keys.md](text-keys.md) | 148 keys; format proposed |
+| Texts | [text-keys.md](text-keys.md) | 155 texts, with place, context and plural |
 | Icons and colours | [icons-colours.md](icons-colours.md) | described; other states missing |
 | Preferences | [preferences.md](preferences.md) | 12 pages and 3 subpages described |
 | Other windows | [dialogs.md](dialogs.md) | 10 described |
