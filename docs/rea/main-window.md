@@ -99,8 +99,26 @@ While downloading (disabled items in italics):
 | Set Download Limit, Set Upload Limit | Unlimited (selected), —, 25, 40, 45, 50, 55, 60, 75, 100, 150, 200, 250, 500, 750 and 1000 kB/s |
 | Remove And | Delete .torrent, Delete .torrent + Data, Delete Data |
 | Advanced | Reset Bans, Clear Peer List, Set Download Location..., Show Download Bar |
+### Column widths
+
+In px, in the order of the columns: torrent list 200, 22, 60, 54, 100, 16, 60, 60, 80, 80, 55, 80, 45, 45, 70, 100, 100. Trackers 240, 100, 100, 60, 60, 75. Peers 130, 120, 50, 50, 80, 80, 50, 80, 80, 60. Pieces 40, 60, 75, 200, 80, 80, 50. Files 300, 60, 60, 60, 65, 120, 60.
+
+### Other menus
+
+| Where (right click) | Items |
+|---|---|
+| Sidebar, Torrents and Labels | Add Torrent..., Add RSS Feed..., —, then the context menu of a torrent |
+| Sidebar, Feeds | Add Torrent..., Add RSS Feed..., —, RSS Downloader, —, Update Feed, Disable Feed, Edit Feed..., Delete Feed, Clear Feed History |
+| Status bar, DHT | Enable Scheduler, Enable DHT (checked) |
+| Status bar, download and upload | the same list as Set Download Limit |
+| Logger | Peer Traffic Logging >, Error Logging >, Verbose Logging >, Clear all logging flags, —, Copy, —, Log to file..., —, Dump DHT Buckets, Dump DHT Tracked, Dump Memory Info, —, Clear Log |
+
+### Lists of the Speed tab
+
+- Show: Upload & Download, Download, Upload, Disk Statistics, Transfer Cap, Transfer History, Network Overhead, uTP delay.
+- Resolution: 1 second, 5 seconds, 30 seconds, 5 minutes.
 ## Still open
 
 - Stopped before finishing, checking, and several torrents at once.
-- Column widths and the Feeds view.
+- The Feeds view with content.
 - Texts in pt-BR and drawings (`.svg`).

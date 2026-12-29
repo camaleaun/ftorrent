@@ -221,7 +221,24 @@ Client area: 453×538 px. Title: name of the torrent, then "Torrent Properties".
 | Drop-down, can be typed in | 30, 231 | 354×23 | | |
 | Button | 389, 231 | 35×23 | ... | |
 | Text | 32, 263 | 382×221 | the commands and states of Preferences, Advanced > Run Program | |
+## Contents of the drop-down lists
+
+| Window | List | Items |
+|---|---|---|
+| Preferences, General | Language | (System Default), English; more after downloading a language pack |
+| Preferences, UI Settings | Double click, both lists | Show Properties, Start/Stop, Open Folder, Show Download Bar |
+| Preferences, Connection | Proxy type | (none), Socks4, Socks5, HTTPS, HTTP |
+| Preferences, BitTorrent | Outgoing encryption | Disabled, Enabled, Forced |
+| Preferences, Transfer Cap | Unit | MB, GB |
+| Preferences, Transfer Cap | Days | 1, 2, 5, 7, 10, 14, 15, 20, 21, 28, 30, 31 |
+| Create New Torrent | Piece size | (auto detect), 16, 32, 64, 128, 256, 512, 1024, 2048 and 4096 kB |
+| RSS Downloader | Minimum interval | (match always), (match only once), 12 hours, 1, 2, 3 and 4 days, 1, 2 and 3 weeks, 1 month |
+| Setup Guide | Upload speed | Current Settings (Unlimited), 28.8 and 56 kbit/s (Dial-up), 64, 96, 128, 192, 256, 384, 512, 640 and 768 kbit/s, 1, 1.5, 2, 5, 10, 20, 40, 50 and 100 Mbit/s |
+
+## RSS Downloader, History tab
+
+One list with a header that fills the page (24, 46, size 562×316) and the button Delete below it, on the right (498, 369, size 88×26). Measured with the window at 614×456 px.
 ## Still open
 
-- Feeds with content, other messages and errors, and the History tab.
+- Feeds with content, and other messages and errors.
 - Texts in pt-BR.
