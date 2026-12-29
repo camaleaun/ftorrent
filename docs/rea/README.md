@@ -17,3 +17,17 @@ Status: in progress.
 ## Size requirement
 
 fTorrent must be as light as the reference 2.2.1 client. Working target: the file a person downloads and runs is at most **399,736 bytes**, the size of the reference file as distributed. That file is packed; it is 913,272 bytes unpacked. Staying under the target without packing is recommended, not required.
+
+## Security requirement
+
+The torrent part must be modern and secure, with no known holes. This may add some size, but as little as possible.
+
+Proposed baseline, still to be reviewed:
+
+- Limit nesting depth, lengths and memory in every parser (bencode, peer messages, metadata).
+- Reject file paths that leave the download folder (`..`, absolute paths, reserved names).
+- Support v2 torrents (SHA-256) next to v1 (SHA-1).
+- Limit replies to unverified UDP senders (DHT, uTP) so the client cannot be used to amplify attacks.
+- HTTPS only for updates and language packs, with signature or hash checks. No third-party offers, no local web interface by default.
+- Use the cryptography of the operating system instead of bundling a library. Measured on Windows with a minimal window: SHA-256, random numbers and HTTPS add 512 bytes on x64 (101,376 to 101,888) and 1,024 on arm64 (104,448 to 105,472).
+- Keep compiler protections on (CFG, ASLR, DEP) and fuzz the parsers in CI.
