@@ -82,6 +82,7 @@ Seen with one Linux image of 3.80 GB, for a few minutes.
 | Seeding | Seeding | * | remove, pause, stop |
 | Paused | Paused | * | remove, start, pause, stop |
 | Stopped after finishing | Finished | empty | remove, start |
+| Error, for example a deleted file | Error: and the reason | empty | remove, start |
 
 The Logger tab is a list of lines with date and time in square brackets.
 
@@ -100,6 +101,6 @@ While downloading (disabled items in italics):
 | Advanced | Reset Bans, Clear Peer List, Set Download Location..., Show Download Bar |
 ## Still open
 
-- Stopped before finishing, error and checking, and several torrents at once.
+- Stopped before finishing, checking, and several torrents at once.
 - Column widths and the Feeds view.
 - Texts in pt-BR and drawings (`.svg`).

@@ -56,14 +56,14 @@ Measured from the pixels of the reference program at 100% scale, light theme. Si
 ## Tabs, list and status bar
 
 - Tabs: General (i in a circle), Trackers (arrows meeting in the centre), Peers (person), Pieces (grid of squares), Files (folder), Speed (line graph), Logger (text lines).
-- List, icon before the name: downloading, green down arrow `#64B164`; seeding, blue up arrow `#2590F4` with a small green part; paused, two vertical bars `#BF9035`; finished and stopped, check mark `#008163`.
+- List, icon before the name: downloading, green down arrow `#64B164`; seeding, blue up arrow `#2590F4` with a small green part; paused, two vertical bars `#BF9035`; finished and stopped, check mark `#008163`; error, X `#BF1E35`.
 - Status bar: orange triangle `#FF9900` with an exclamation mark just after connecting and without internet; otherwise a green circle with a check mark.
 
 ## Bars and graph
 
 | Part | Colour |
 |---|---|
-| Progress in the list | `#86C440` on white, percentage as text on top; `#3399FF` while seeding |
+| Progress in the list | `#86C440` on white, percentage as text on top; `#3399FF` while seeding, `#FF0000` with an error |
 | Overall progress, General tab | `#5050FF` |
 | Blocks received, Pieces tab | `#6060FF` |
 | Blocks missing, Pieces tab | `#C0C0FF` |

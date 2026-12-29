@@ -173,7 +173,15 @@ Client area: 490×402 px. A standard Windows message with the information icon a
 
 Client area: 313×311 px. Icon and name at the top, version and build below, copyright, thanks, and two buttons: Webpage and Close. fTorrent uses its own texts and drawing.
 
+## Confirm removal
+
+Client area: 360×123 px. A Windows question window: question icon, "Are you sure you want to remove the selected torrent?" in larger blue text, a checkbox "Always perform this check" (on), and the buttons Yes (default) and No in the language of Windows.
+
+## Apps page
+
+A web page inside the main window. Without internet it shows a message that asks to check the connection. fTorrent does not have it.
+
 ## Still open
 
-- Properties of a torrent, Feeds with content, the apps page, messages and errors, and the History tab.
+- Properties of a torrent, Feeds with content, other messages and errors, and the History tab.
 - Texts in pt-BR.

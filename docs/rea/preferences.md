@@ -262,6 +262,104 @@ The list has the columns Name and Value, sorted by name. The field to edit the s
 | List | 170, 70 | 464×285 |  |  |
 | Text | 173, 366 | 67×15 | Value: |  |
 
+### Advanced options
+
+The 91 options and the values seen. fTorrent does not need all of them.
+
+| Name | Value |
+|---|---|
+| `allow_pairing` | true |
+| `bt.allow_same_ip` | false |
+| `bt.ban_ratio` | 128 |
+| `bt.ban_threshold` | 3 |
+| `bt.compact_allocation` | false |
+| `bt.connect_speed` | 7 |
+| `bt.enable_tracker` | false |
+| `bt.graceful_shutdown` | true |
+| `bt.multiscrape` | true |
+| `bt.no_connect_to_services` | true |
+| `bt.no_connect_to_services_list` | 25,80,110,443,6666,6667 |
+| `bt.prio_first_last_piece` | false |
+| `bt.ratelimit_tcp_only` | false |
+| `bt.scrape_stopped` | false |
+| `bt.send_have_to_seed` | true |
+| `bt.set_sockbuf` | false |
+| `bt.shutdown_tracker_timeout` | 15 |
+| `bt.shutdown_upnp_timeout` | 5 |
+| `bt.tcp_rate_control` | true |
+| `bt.transp_disposition` | 31 |
+| `bt.use_ban_ratio` | true |
+| `bt.use_rangeblock` | true |
+| `btapps.auto_update_btapps` | true |
+| `btapps.auto_update_btinstalls` | false |
+| `btapps.install_unsigned_apps` | false |
+| `dht.rate` | -1 |
+| `diskio.coalesce_write_size` | 2097152 |
+| `diskio.coalesce_writes` | true |
+| `diskio.flush_files` | true |
+| `diskio.max_write_queue` | 32 |
+| `diskio.no_zero` | true |
+| `diskio.smart_hash` | true |
+| `diskio.smart_sparse_hash` | true |
+| `diskio.sparse_files` | false |
+| `diskio.use_partfile` | true |
+| `gui.auto_restart` | true |
+| `gui.bypass_search_redirect` | false |
+| `gui.color_progress_bars` | true |
+| `gui.compat_diropen` | false |
+| `gui.default_del_action` | 0 |
+| `gui.delete_to_trash` | true |
+| `gui.graph_legend` | true |
+| `gui.graph_overhead` | true |
+| `gui.graph_tcp_rate_control` | false |
+| `gui.graphic_progress` | true |
+| `gui.log_date` | true |
+| `gui.overhead_in_statusbar` | false |
+| `gui.piecebar_progress` | false |
+| `gui.report_problems` | true |
+| `gui.show_av_icon` | false |
+| `gui.show_rss_favicons` | true |
+| `gui.tall_category_list` | true |
+| `gui.toolbar_labels` | false |
+| `gui.transparent_graph_legend` | false |
+| `gui.update_rate` | 1000 |
+| `ipfilter.enable` | true |
+| `isp.bep22` | false |
+| `net.bind_ip` |  |
+| `net.calc_overhead` | false |
+| `net.calc_rss_overhead` | true |
+| `net.calc_tracker_overhead` | true |
+| `net.disable_incoming_ipv6` | false |
+| `net.discoverable` | true |
+| `net.limit_excludeslocal` | false |
+| `net.low_cpu` | false |
+| `net.max_halfopen` | 100 |
+| `net.outgoing_ip` |  |
+| `net.outgoing_max_port` | 0 |
+| `net.outgoing_port` | 0 |
+| `net.upnp_tcp_only` | false |
+| `net.utp_dynamic_packet_size` | true |
+| `net.utp_initial_packet_size` | 4 |
+| `net.utp_packet_size_interval` | 10 |
+| `net.utp_receive_target_delay` | 100 |
+| `net.utp_target_delay` | 100 |
+| `net.wsaevents` | 6 |
+| `peer.disconnect_inactive` | true |
+| `peer.disconnect_inactive_interval` | 300 |
+| `peer.lazy_bitfield` | true |
+| `peer.resolve_country` | false |
+| `queue.dont_count_slow_dl` | true |
+| `queue.dont_count_slow_ul` | true |
+| `queue.prio_no_seeds` | true |
+| `queue.slow_dl_threshold` | 1000 |
+| `queue.slow_ul_threshold` | 1000 |
+| `queue.use_seed_peer_ratio` | true |
+| `rss.feed_as_default_label` | true |
+| `rss.smart_repack_filter` | true |
+| `rss.update_interval` | 15 |
+| `sys.enable_wine_hacks` | true |
+| `webui.token_auth` | true |
+
 ## Advanced > UI Extras
 
 | Control | Position (px) | Size (px) | Text or value | State |
@@ -311,5 +409,4 @@ The list has the columns Name and Value, sorted by name. The field to edit the s
 
 ## Still open
 
-- The complete list of advanced options.
 - Windows opened by the buttons, and texts in pt-BR.
