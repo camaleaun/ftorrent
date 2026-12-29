@@ -4,15 +4,16 @@ One file per screen, each with: measured size (px at 100% scale), controls, text
 
 Measurement methods:
 
-- Window templates: exact positions and sizes in dialog units, converted to px at 100% scale. Preferred when available.
-- Screen captures of a Windows 7 desktop: the scale is calibrated with standard Windows 7 metrics (default push button about 85×24 px, taskbar 40 px), so values are accurate to about ±5 px. These came out about 18% larger than the templates; the cause is still open (see [installer.md](installer.md)).
+- The reference program running at 100% scale: positions and sizes read from its windows. Preferred when available.
+- Screen captures of a Windows 7 desktop: the scale is calibrated with standard Windows 7 metrics (default push button about 85×24 px, taskbar 40 px), so values are accurate to about ±5 px.
 
 Status: in progress.
 
 | Screen | File | State |
 |---|---|---|
-| Installer | [installer.md](installer.md) | layout measured; texts, order and drawings missing |
-| Main window | | not started |
+| Installer | [installer.md](installer.md) | described; drawings and pt-BR texts missing |
+| Main window | [main-window.md](main-window.md) | described without torrents |
+| Preferences | | captured, not described yet |
 
 ## Size requirement
 
