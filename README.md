@@ -18,6 +18,7 @@ A small native BitTorrent-style client, built with [forge](https://github.com/ca
 |---|---|
 | `docs/rea/` | Screen-by-screen analysis: measured sizes, controls, texts, states, flows, and drawings (SVG) |
 | `assets/` | Our icon (SVG, Liquid Glass layers) and other original artwork |
+| `core/` | The torrent core in C++, without interface: reading `.torrent` files, with tests and a fuzzer |
 | `app/` | The forge app: installer and main window |
 
 ## License
