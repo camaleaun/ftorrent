@@ -32,7 +32,7 @@ Measured from the pixels of the reference program at 100% scale, light theme. Si
 | Add from URL | chain link with a plus sign | 24×24 | blue, black plus |
 | Create torrent | sheet with squares and a small gear | 23×23 | dark green, grey, black gear |
 | Remove | X | 21×21 | red |
-| Start | triangle pointing right | | seen only disabled |
+| Start | triangle pointing right | about 18×24 | light green |
 | Pause | two vertical bars | 18×20 | orange |
 | Stop | octagon | 22×22 | red |
 | Move up, move down | arrow heads | | seen only disabled |
@@ -56,14 +56,14 @@ Measured from the pixels of the reference program at 100% scale, light theme. Si
 ## Tabs, list and status bar
 
 - Tabs: General (i in a circle), Trackers (arrows meeting in the centre), Peers (person), Pieces (grid of squares), Files (folder), Speed (line graph), Logger (text lines).
-- List: a torrent that is downloading has a green down arrow, `#64B164`, before its name.
-- Status bar: orange triangle with an exclamation mark just after connecting; later a green circle with a check mark.
+- List, icon before the name: downloading, green down arrow `#64B164`; seeding, blue up arrow `#2590F4` with a small green part; paused, two vertical bars `#BF9035`; finished and stopped, check mark `#008163`.
+- Status bar: orange triangle `#FF9900` with an exclamation mark just after connecting and without internet; otherwise a green circle with a check mark.
 
 ## Bars and graph
 
 | Part | Colour |
 |---|---|
-| Progress in the list | `#86C440` on white, percentage as text on top |
+| Progress in the list | `#86C440` on white, percentage as text on top; `#3399FF` while seeding |
 | Overall progress, General tab | `#5050FF` |
 | Blocks received, Pieces tab | `#6060FF` |
 | Blocks missing, Pieces tab | `#C0C0FF` |

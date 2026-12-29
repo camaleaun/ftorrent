@@ -75,6 +75,16 @@ Seen with one Linux image of 3.80 GB, for a few minutes.
 | Files | Path, Size, Done, %, # Pieces, Pieces (bar), Priority |
 | Speed | Show and Resolution lists, then the graph with the scale in kB/s, "Grid: 1 minute" and "Time (5 seconds step)" |
 
+### Other states
+
+| State | Status text | # | Toolbar: active buttons |
+|---|---|---|---|
+| Seeding | Seeding | * | remove, pause, stop |
+| Paused | Paused | * | remove, start, pause, stop |
+| Stopped after finishing | Finished | empty | remove, start |
+
+The Logger tab is a list of lines with date and time in square brackets.
+
 ### Context menu of a torrent
 
 While downloading (disabled items in italics):
@@ -90,7 +100,6 @@ While downloading (disabled items in italics):
 | Advanced | Reset Bans, Clear Peer List, Set Download Location..., Show Download Bar |
 ## Still open
 
-- Other torrent states (paused, stopped, seeding, finished, error) and several torrents at once.
-- Column widths, the Logger tab, and the Feeds view.
-- Preferences, 12 pages: General, UI Settings, Directories, Connection, Bandwidth, BitTorrent, Transfer Cap, Queueing, Scheduler, Web UI, Playback, Advanced. Captured, not described yet. Client area: 665×469 px.
+- Stopped before finishing, error and checking, and several torrents at once.
+- Column widths and the Feeds view.
 - Texts in pt-BR and drawings (`.svg`).
