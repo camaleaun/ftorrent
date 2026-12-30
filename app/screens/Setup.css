@@ -1,0 +1,18 @@
+/* Measured on the reference wizard: docs/rea/installer.md. */
+.setup { width: 581px; height: 401px; }
+.language { padding: 11px; gap: 6px; flex: 1; }
+.failed { white-space: normal; }
+.ways { flex-direction: row; gap: 9px; }
+.header { flex-direction: row; height: 68px; padding: 11px 24px 0 12px; background: field; }
+.titles { flex: 1; gap: 3px; }
+.title { font-weight: bold; }
+.subtitle-box { padding: 0 0 0 6px; }
+.logo { width: 32px; height: 32px; }
+.content { flex: 1; padding: 18px 14px; gap: 14px; align-items: start; }
+.paragraph { white-space: normal; width: 553px; }
+.line { height: 1px; background: line; }
+.footer { flex-direction: row; padding: 24px 13px 13px 13px; }
+.action { width: 88px; height: 26px; }
+.buttons { flex-direction: row; justify-content: end; }
+.apart { width: 14px; }
+.space { flex: 1; }
