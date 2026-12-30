@@ -1,0 +1,13 @@
+{
+  "name": "ftorrent",
+  "version": "2.2.1-rc.1",
+  "description": "A small native BitTorrent client",
+  "license": "MIT",
+  "repository": "github:camaleaun/ftorrent",
+  "forge": {
+    "displayName": "fTorrent",
+    "appId": "io.github.camaleaun.ftorrent",
+    "languages": "../languages",
+    "icon": "../assets/ftorrent-icon.svg"
+  }
+}

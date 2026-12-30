@@ -1,0 +1,80 @@
+name: CI
+
+on:
+  push:
+    branches: [trunk]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  # The forge commit the app is built with: change it on purpose, so a build can be repeated.
+  FORGE_REF: f97f5f9a17de157bb9cc9b2b0eb6e7b631bd25ca
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-2025, windows-11-arm, ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: camaleaun/forge
+          ref: ${{ env.FORGE_REF }}
+          path: .forge
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Test the scripts
+        run: node --test scripts/size.test.mjs
+      - name: Check the translations
+        run: node .forge/src/cli/forge.ts i18n check --project app --missing-only
+      # WiX 6 and later ask for a paid license, so it stays at 4.
+      - name: Install the .msi tool
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          dotnet tool install --global wix --version 4.0.4
+          & "$env:USERPROFILE\.dotnet\tools\wix.exe" extension add --global WixToolset.UI.wixext/4.0.4
+          "$env:USERPROFILE\.dotnet\tools" | Out-File -Append -Encoding utf8 $env:GITHUB_PATH
+      - name: Install the Linux build tools
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends cmake g++ pkg-config libgtk-4-dev libsoup-3.0-dev rpm
+      - name: Generate
+        run: |
+          target=linux
+          [ "$RUNNER_OS" = macOS ] && target=macos
+          [ "$RUNNER_OS" = Windows ] && target=windows
+          node .forge/src/cli/forge.ts build --project app --target "$target" --out out/src
+      - name: Build and package
+        timeout-minutes: 15
+        run: |
+          cmake -S out/src -B out/build -DCMAKE_BUILD_TYPE=Release
+          cmake --build out/build --config Release
+          cd out/build && cpack -C Release
+      - name: Measure the downloaded files
+        run: |
+          shopt -s nullglob
+          node scripts/size.mjs out/build/*.dmg out/build/ftorrent-*.exe out/build/*.msi out/build/*.deb out/build/*.rpm out/build/*.tar.gz | tee size.md
+          cat size.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ftorrent-${{ matrix.os }}
+          path: |
+            out/build/*.dmg
+            out/build/ftorrent-*.exe
+            out/build/*.msi
+            out/build/*.deb
+            out/build/*.rpm
+            out/build/*.tar.gz
+          if-no-files-found: warn
