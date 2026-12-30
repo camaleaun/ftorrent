@@ -61,11 +61,11 @@ jobs:
           cmake -S out/src -B out/build -DCMAKE_BUILD_TYPE=Release
           cmake --build out/build --config Release
           cd out/build && cpack -C Release
-      # The .msi, for installing on a whole machine, is measured but exempt from the ceiling (owner's decision).
+      # The .msi and the AppImage are measured but exempt from the ceiling (owner's decision).
       - name: Measure the downloaded files
         run: |
           shopt -s nullglob
-          node scripts/size.mjs --report-only=.msi out/build/*.dmg out/build/ftorrent-*.exe out/build/*.msi out/build/*.deb out/build/*.rpm out/build/*.tar.gz | tee size.md
+          node scripts/size.mjs --report-only=.msi --report-only=.AppImage out/build/*.dmg out/build/ftorrent-*.exe out/build/*.msi out/build/*.deb out/build/*.rpm out/build/*.tar.gz | tee size.md
           cat size.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
