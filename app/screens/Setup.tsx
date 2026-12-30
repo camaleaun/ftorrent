@@ -27,6 +27,7 @@ function Language() {
         <text>Please choose your language</text>
         <select language />
         <progress source="language-download" />
+        <text when="language-downloading">Getting the translation...</text>
         <text class="failed" when="language-failed">The language could not be downloaded. Try again?</text>
         <view class="ways" when="language-failed">
           <button onClick={retryLanguage}>Try &amp;again</button>
@@ -93,6 +94,12 @@ function Warning() {
 export default function Setup() {
   return (
     <window class="setup" title={sprintf(__('fTorrent %s setup'), VERSION)}>
+      <only windows>
+        <confirmClose yes={__('&Yes')} no={__('&No')}>{__('Leave the setup? Nothing was installed.')}</confirmClose>
+      </only>
+      <except windows>
+        <confirmClose yes={__('&Yes')} no={__('&No')}>{__('Leave now? fTorrent will ask again next time.')}</confirmClose>
+      </except>
       <steps>
         <Language />
         <Welcome />
