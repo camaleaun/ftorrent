@@ -57,6 +57,7 @@ Later, without an order: Armenian, Basque, Belarusian, Bosnian, Bulgarian, Catal
 | `docs/rea/` | Screen-by-screen analysis: measured sizes, controls, texts, states, flows, and drawings (SVG) |
 | `assets/` | Our icon (SVG, Liquid Glass layers) and other original artwork |
 | `languages/` | Our translations, one `.lang` file per language |
+| `core/` | The torrent core in C++, without interface: reading `.torrent` files, with tests and a fuzzer |
 | `app/` | The forge app: installer and main window |
 
 ## License
