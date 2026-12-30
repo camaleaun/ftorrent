@@ -8,6 +8,9 @@
     "displayName": "fTorrent",
     "appId": "io.github.camaleaun.ftorrent",
     "languages": "../languages",
-    "icon": "../assets/ftorrent-icon.svg"
+    "icon": "../assets/ftorrent-icon.svg",
+    "i18n": {
+      "allowUnused": true
+    }
   }
 }
