@@ -1,12 +1,16 @@
 // The first run: the language, the welcome and the warning about who sells the free program.
-// On Windows these are the installer; on macOS and Linux they show once, before the app.
-import { __, sprintf } from 'forge';
+// On Windows these are the installer; on macOS and Linux they show once, before the app, and end with the system options.
+import { __, sprintf, state } from 'forge';
 import app from '../package.json' with { type: 'json' };
 import logo from '../icons/ftorrent.svg';
 import './Setup.css';
 
 // What people read: the release candidate suffix stays in the file names.
 const VERSION = app.version.split('-')[0];
+
+// What the person chooses for this computer: off until asked for.
+const autostart = state(false, { save: 'startWithSystem', autostart: true });
+const isDefault = state(false, { save: 'isDefault', associate: true });
 
 function Header({ title, subtitle }: { title: unknown; subtitle?: unknown }) {
   return (
@@ -82,8 +86,29 @@ function Warning() {
           <button class="action" primary onClick={finish}>&amp;Install</button>
         </only>
         <except windows>
-          <button class="action" primary onClick={finish}>&amp;Finish</button>
+          <button class="action" primary onClick={next}>&amp;Next</button>
         </except>
+        <view class="apart" />
+        <button class="action" cancel onClick={quit}>Cancel</button>
+      </view>
+    </step>
+  );
+}
+
+// Not on Windows yet: the installer gets these boxes when the generator has them there.
+function System() {
+  return (
+    <step id="system">
+      <Header title={__('System')} />
+      <view class="content">
+        <checkbox checked={autostart}>Start with the computer</checkbox>
+        <checkbox checked={isDefault}>Open torrent files and magnet links with fTorrent</checkbox>
+      </view>
+      <view class="line" />
+      <view class="footer">
+        <view class="space" />
+        <button class="action" onClick={back}>&amp;Back</button>
+        <button class="action" primary onClick={finish}>&amp;Finish</button>
         <view class="apart" />
         <button class="action" cancel onClick={quit}>Cancel</button>
       </view>
@@ -104,6 +129,9 @@ export default function Setup() {
         <Language />
         <Welcome />
         <Warning />
+        <except windows>
+          <System />
+        </except>
       </steps>
     </window>
   );
