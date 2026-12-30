@@ -1,0 +1,234 @@
+# Menu bar
+&File	&Arquivo
+&Options	&Opções
+@context menu
+&Help	Aj&uda
+
+# File menu
+@context
+&Add torrent...	&Adicionar torrent...
+A&dd torrent and choose folder...	A&dicionar torrent e escolher a pasta...
+Add torrent from &link...	Adicionar torrent por &link...
+Add &feed...	Adicionar &feed...
+&Create torrent...	&Criar torrent...
+E&xit	&Sair
+
+# Options menu
+&Preferences...	&Preferências...
+&Feed rules...	&Regras dos feeds...
+&Speed guide...	&Guia de velocidade...
+Show &toolbar	Mostrar barra de &ferramentas
+Show &details	Mostrar &detalhes
+Show status &bar	Mostrar barra de &status
+Show side&bar	Mostrar barra &lateral
+When transfers &end	&Quando as transferências acabarem
+
+# Help menu
+Check for &updates	Procurar &atualizações
+&Statistics	&Estatísticas
+&About fTorrent	&Sobre o fTorrent
+
+# Sidebar
+@context torrents
+All	Todos
+Downloading	Baixando
+Completed	Concluídos
+Active	Ativos
+Inactive	Inativos
+@context
+Labels	Etiquetas
+No label	Sem etiqueta
+Feeds	Feeds
+
+# Torrent list, column header
+Name	Nome
+@context column
+Queue	Fila
+@context
+Size	Tamanho
+@context column
+Done	Feito
+@context
+Status	Situação
+Seeds	Seeds
+@context column
+Peers	Peers
+@context
+Down speed	Velocidade de download
+Up speed	Velocidade de upload
+Time left	Tempo restante
+@context column
+Uploaded	Enviado
+@context
+Ratio	Proporção
+Availability	Disponibilidade
+@context column
+Label	Etiqueta
+@context date
+Added	Adicionado em
+Completed	Concluído em
+
+# Torrent list, Status column
+@context state
+Downloading	Baixando
+Seeding	Semeando
+Paused	Pausado
+Stopped	Parado
+Finished	Concluído
+Queued	Na fila
+Checking %s	Conferindo %s
+Error: %s	Erro: %s
+@context
+the downloaded files are missing	os arquivos baixados não foram encontrados
+
+# Torrent context menu
+@context action
+&Open	&Abrir
+@context
+Open &folder	Abrir a pas&ta
+Copy &magnet link	Copiar o link &magnet
+@context action
+&Start	&Iniciar
+@context
+Start no&w	Iniciar a&gora
+@context action
+&Pause	&Pausar
+S&top	Pa&rar
+@context
+Move &up	&Subir na fila
+Move dow&n	&Descer na fila
+@context action
+&Label	Eti&queta
+@context
+New label...	Nova etiqueta...
+&Bandwidth	Uso da &banda
+@context priority
+&High	&Alto
+&Normal	&Normal
+&Low	&Baixo
+@context
+&Download limit	Limite de &download
+&Upload limit	Limite de &upload
+@context speed
+Unlimited	Sem limite
+@context action
+&Remove	Remo&ver
+@context
+Remove &and	Remover &e
+Delete the &torrent file	Apagar o arquivo &torrent
+Delete the &data	Apagar os &dados
+Delete the torrent file and &the data	Apagar o torrent e &os dados
+&Check data again	&Conferir os dados de novo
+Update trac&ker	Atualizar o trac&ker
+Propert&ies	Pr&opriedades
+
+# Detail tabs
+@context tab
+General	Geral
+Trackers	Trackers
+Peers	Peers
+Pieces	Partes
+Files	Arquivos
+Speed	Velocidade
+Log	Registro
+
+# Status bar
+@context
+DHT: %d node	DHT: %d nó	DHT: %d nós
+DHT: off	DHT: desligada
+@context download
+D: %s/s T: %s	D: %s/s T: %s
+@context upload
+U: %s/s T: %s	U: %s/s T: %s
+@context
+Other people can connect to you	Outras pessoas conseguem se conectar a você
+Nobody can connect to you yet	Ninguém consegue se conectar a você ainda
+
+# Add torrent window
+@context window title
+Add %s	Adicionar %s
+@context
+Save in	Salvar em
+Do not check existing data	Não conferir os dados que já existem
+Start when added	Iniciar ao adicionar
+Put first in the queue	Colocar no início da fila
+Contents	Conteúdo
+%d file chosen	%d arquivo escolhido	%d arquivos escolhidos
+@context files
+All	Todos
+None	Nenhum
+
+# Add from link window
+@context
+Address of the torrent or magnet link:	Endereço do torrent ou link magnet:
+
+# Create torrent window
+Create torrent	Criar torrent
+File or folder	Arquivo ou pasta
+Trackers:	Trackers:
+Web seeds:	Web seeds:
+Comment:	Comentário:
+Piece size:	Tamanho das partes:
+Automatic	Automático
+%d piece	%d parte	%d partes
+Private torrent	Torrent privado
+Share after creating	Compartilhar depois de criar
+Create and save...	Criar e salvar...
+
+# Confirmation messages
+Remove %d torrent? The downloaded data stays.	Remover %d torrent? Os dados baixados continuam no disco.	Remover %d torrents? Os dados baixados continuam no disco.
+Delete the data of %d torrent? This cannot be undone.	Apagar os dados de %d torrent? Não dá para desfazer.	Apagar os dados de %d torrents? Não dá para desfazer.
+Always ask	Sempre perguntar
+Remove %d tracker?	Remover %d tracker?	Remover %d trackers?
+
+# Preferences, page list
+@context page
+General	Geral
+@context
+Interface	Interface
+Folders	Pastas
+Connection	Conexão
+Bandwidth	Banda
+BitTorrent	BitTorrent
+Transfer cap	Limite de dados
+@context page
+Queue	Fila
+@context
+Scheduler	Agendador
+Advanced	Avançado
+
+# Preferences, pages
+Language:	Idioma:
+Same as Windows	O mesmo do Windows
+Start with Windows	Iniciar com o Windows
+Check for updates automatically	Procurar atualizações automaticamente
+Outgoing encryption:	Criptografia de saída:
+Maximum upload speed (0: no limit):	Velocidade máxima de upload (0: sem limite):
+Maximum download speed (0: no limit):	Velocidade máxima de download (0: sem limite):
+%d day	%d dia	%d dias
+
+# Installer
+Please choose your language	Escolha o seu idioma
+This will install fTorrent %s.	Isto vai instalar o fTorrent %s.
+Licence	Licença
+I &accept	&Aceito
+Install in:	Instalar em:
+Add to the Start menu	Adicionar ao menu Iniciar
+Add a desktop icon	Adicionar um ícone na área de trabalho
+Open torrent files and magnet links with fTorrent	Abrir arquivos torrent e links magnet com o fTorrent
+&Install	&Instalar
+The language could not be downloaded. Try again?	Não foi possível baixar o idioma. Tentar de novo?
+
+# Buttons shared by the windows
+OK	OK
+Cancel	Cancelar
+&Apply	&Aplicar
+Close	Fechar
+&Back	&Voltar
+&Next	Ava&nçar
+Browse...	Procurar...
+@context button
+&Help	Aj&uda
+@context
+&Yes	&Sim
+&No	&Não

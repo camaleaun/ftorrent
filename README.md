@@ -16,11 +16,11 @@ A small native BitTorrent-style client, built with [forge](https://github.com/ca
 
 English is built in. The other languages are written for fTorrent, from the list of texts in [`docs/rea/text-keys.md`](docs/rea/text-keys.md), in the same `.lang` format as Forge apps. The list has 155 texts so far and grows with the interface.
 
-**No translation is done yet.** The order below is a proposal:
+**Portuguese (Brazil) is written** ([`languages/pt-BR.lang`](languages/pt-BR.lang)) and passes the build check of Forge; it was not seen on screen yet, because the app does not exist. The others are missing. The order below is a proposal:
 
 | Priority | Language | Tag | Translated | Plural rule in Forge |
 |---|---|---|---|---|
-| 1 | Portuguese (Brazil) | `pt-BR` | 0 of 155 | ready |
+| 1 | Portuguese (Brazil) | `pt-BR` | 155 of 155 | ready |
 | 2 | Spanish | `es` | 0 of 155 | ready |
 | 3 | French | `fr` | 0 of 155 | ready |
 | 4 | German | `de` | 0 of 155 | ready |
@@ -56,6 +56,7 @@ Later, without an order: Armenian, Basque, Belarusian, Bosnian, Bulgarian, Catal
 |---|---|
 | `docs/rea/` | Screen-by-screen analysis: measured sizes, controls, texts, states, flows, and drawings (SVG) |
 | `assets/` | Our icon (SVG, Liquid Glass layers) and other original artwork |
+| `languages/` | Our translations, one `.lang` file per language |
 | `app/` | The forge app: installer and main window |
 
 ## License
