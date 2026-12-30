@@ -36,14 +36,6 @@ jobs:
         run: node --test scripts/size.test.mjs
       - name: Check the translations
         run: node .forge/src/cli/forge.ts i18n check --project app --missing-only
-      # WiX 6 and later ask for a paid license, so it stays at 4.
-      - name: Install the .msi tool
-        if: runner.os == 'Windows'
-        shell: pwsh
-        run: |
-          dotnet tool install --global wix --version 4.0.4
-          & "$env:USERPROFILE\.dotnet\tools\wix.exe" extension add --global WixToolset.UI.wixext/4.0.4
-          "$env:USERPROFILE\.dotnet\tools" | Out-File -Append -Encoding utf8 $env:GITHUB_PATH
       - name: Install the Linux build tools
         if: runner.os == 'Linux'
         run: |
@@ -60,12 +52,12 @@ jobs:
         run: |
           cmake -S out/src -B out/build -DCMAKE_BUILD_TYPE=Release
           cmake --build out/build --config Release
-          cd out/build && cpack -C Release
-      # The .msi and the AppImage are measured but exempt from the ceiling (owner's decision).
+          # On Windows the .exe is the download and installs itself: no .msi (and no AppImage anywhere).
+          if [ "$RUNNER_OS" != Windows ]; then cd out/build && cpack -C Release; fi
       - name: Measure the downloaded files
         run: |
           shopt -s nullglob
-          node scripts/size.mjs --report-only=.msi --report-only=.AppImage out/build/*.dmg out/build/ftorrent-*.exe out/build/*.msi out/build/*.deb out/build/*.rpm out/build/*.tar.gz | tee size.md
+          node scripts/size.mjs out/build/*.dmg out/build/ftorrent-*.exe out/build/*.deb out/build/*.rpm out/build/*.tar.gz | tee size.md
           cat size.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
@@ -74,7 +66,6 @@ jobs:
           path: |
             out/build/*.dmg
             out/build/ftorrent-*.exe
-            out/build/*.msi
             out/build/*.deb
             out/build/*.rpm
             out/build/*.tar.gz
