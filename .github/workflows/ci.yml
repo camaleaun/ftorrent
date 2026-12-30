@@ -10,7 +10,7 @@ permissions:
 
 env:
   # The forge commit the app is built with: change it on purpose, so a build can be repeated.
-  FORGE_REF: f7557ff04b4a8bf893523f5b8cf65679c174d6ff
+  FORGE_REF: 525cf8567ffb8136299e3aa58b3efd8518e01517
 
 jobs:
   build:
@@ -32,7 +32,7 @@ jobs:
       - name: Test the scripts
         run: node --test scripts/size.test.mjs
       # The .msi and the AppImage are not made: on Windows the .exe is the download and installs itself.
-      - uses: camaleaun/forge-action@10f4f17cd432599fdfd1ce070557726e7c43ebb6
+      - uses: camaleaun/forge-action@f8e7c41bdb0ee4fa16989d7406a82ec901f6de72 # v1.5.0
         with:
           project-dir: app
           target: ${{ matrix.target }}
