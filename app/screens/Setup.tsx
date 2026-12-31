@@ -17,7 +17,7 @@ function Header({ title, subtitle }: { title: unknown; subtitle?: unknown }) {
     <view class="header">
       <view class="titles">
         <text class="title">{title}</text>
-        {subtitle ? <view class="subtitle-box"><text>{subtitle}</text></view> : null}
+        {subtitle ? <view class="subtitle-box"><text class="subtitle">{subtitle}</text></view> : null}
       </view>
       <icon class="logo" src={logo} />
     </view>
@@ -63,7 +63,9 @@ function Welcome() {
         </only>
         <view class="space" />
         <button class="action" primary onClick={next}>&amp;Next</button>
-        <view class="apart" />
+        <only windows>
+          <view class="apart" />
+        </only>
         <button class="action" cancel onClick={quit}>Cancel</button>
       </view>
     </step>
@@ -88,7 +90,9 @@ function Warning() {
         <except windows>
           <button class="action" primary onClick={next}>&amp;Next</button>
         </except>
-        <view class="apart" />
+        <only windows>
+          <view class="apart" />
+        </only>
         <button class="action" cancel onClick={quit}>Cancel</button>
       </view>
     </step>
@@ -109,7 +113,9 @@ function System() {
         <view class="space" />
         <button class="action" onClick={back}>&amp;Back</button>
         <button class="action" primary onClick={finish}>&amp;Finish</button>
-        <view class="apart" />
+        <only windows>
+          <view class="apart" />
+        </only>
         <button class="action" cancel onClick={quit}>Cancel</button>
       </view>
     </step>
