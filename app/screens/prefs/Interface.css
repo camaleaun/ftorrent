@@ -1,0 +1,5 @@
+.p02-label { width: 170px; }
+.p02-list { width: 240px; }
+/* The second column takes the longer texts. */
+.p02-cols { gap: 8px; }
+.p02-first { width: 252px; gap: 7px; align-items: start; }
