@@ -1,0 +1,3 @@
+.p13-row { flex-direction: row; gap: 8px; align-items: center; }
+.p13-label { width: 90px; }
+.p13-input { flex: 1; }
