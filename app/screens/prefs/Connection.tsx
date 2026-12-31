@@ -74,6 +74,8 @@ export default function Connection() {
         <view class="pf-row">
           <text>User:</text>
           <input class="pf-fill" value={user} enabled={signIn} />
+        </view>
+        <view class="pf-row">
           <text>Password:</text>
           <input class="pf-fill" value={password} enabled={signIn} />
         </view>
