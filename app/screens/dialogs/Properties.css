@@ -1,1 +1,12 @@
-.d11-window { width: 453px; height: 538px; }
+.d11-window { width: 453px; height: 572px; padding: 0; gap: 0; align-items: stretch; }
+.d11-tabs { flex-direction: row; padding: 6px 12px; gap: 4px; }
+.d11-tab { width: 110px; }
+.d11-rule { height: 1px; background: line; }
+.d11-body { flex: 1; overflow: scroll; padding: 8px 14px; gap: 6px; align-items: stretch; }
+.d11-advanced { flex: 1; gap: 0; align-items: stretch; }
+.d11-box { padding: 6px 12px; gap: 4px; align-items: stretch; }
+.d11-line { flex-direction: row; gap: 8px; align-items: center; }
+.d11-grow { flex: 1; }
+.d11-number { width: 72px; }
+.d11-footer { flex-direction: row; justify-content: end; padding: 9px 12px; gap: 10px; }
+.d11-button { width: 88px; height: 26px; }

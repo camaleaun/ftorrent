@@ -814,6 +814,11 @@ Downloaded on	Baixado em
 @context
 Nothing was downloaded by the rules yet.	Nada foi baixado pelas regras ainda.
 
+# T5: D05 and D14
+@context
+Help	Ajuda
+fTorrent does not look for updates yet.	O fTorrent ainda não procura atualizações.
+
 # D07 Speed guide
 @context window title
 Speed guide	Guia de velocidade

@@ -1,0 +1,7 @@
+.d06-tab { flex: 1; gap: 0; align-items: stretch; }
+.d06-head { flex-direction: row; height: 24px; padding: 4px 12px; gap: 8px; }
+.d06-grow { flex: 1; }
+.d06-date { width: 160px; }
+.d06-list { flex: 1; padding: 12px; align-items: center; }
+.d06-buttons { flex-direction: row; justify-content: end; padding: 8px 12px; }
+.d06-button { width: 88px; height: 26px; }
