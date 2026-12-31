@@ -20,6 +20,7 @@
 @only macos {
   .pages { background: field; }
   .band { background: field; }
+  .prefs-footer { background: field; }
 }
 @only linux {
   .sheet { background: field; }
