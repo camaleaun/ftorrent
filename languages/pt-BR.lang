@@ -259,3 +259,6 @@ Browse...	Procurar...
 @context
 &Yes	&Sim
 &No	&Não
+
+@context window title
+Preferences	Preferências

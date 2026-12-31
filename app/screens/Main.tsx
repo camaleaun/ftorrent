@@ -1,6 +1,6 @@
 // The main window with nothing in it yet: the regions of docs/rea/main-window.md. The toolbar, the list and the tabs
 // only show what they will be; they answer when forge has toolbar buttons, lists and tabs.
-import { __, _x, raw, sprintf, state } from 'forge';
+import { __, _x, openWindow, raw, sprintf, state } from 'forge';
 import add from '../icons/add.svg';
 import addUrl from '../icons/add-url.svg';
 import create from '../icons/create.svg';
@@ -52,7 +52,7 @@ export default function Main() {
           <button class="tool" icon={moveUp} enabled={off} />
           <button class="tool" icon={moveDown} enabled={off} />
           <view class="gap" />
-          <button class="tool" icon={preferences} enabled={off} />
+          <button class="tool" icon={preferences} onClick={() => openWindow('preferences')} />
           <view class="space" />
         </view>
         <view class="rule" />

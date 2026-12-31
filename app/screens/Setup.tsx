@@ -1,16 +1,13 @@
 // The first run: the language, the welcome and the warning about who sells the free program.
 // On Windows these are the installer; on macOS and Linux they show once, before the app, and end with the system options.
-import { __, sprintf, state } from 'forge';
+import { __, sprintf } from 'forge';
+import { autostart, isDefault } from './settings.ts';
 import app from '../package.json' with { type: 'json' };
 import logo from '../icons/ftorrent.svg';
 import './Setup.css';
 
 // What people read: the release candidate suffix stays in the file names.
 const VERSION = app.version.split('-')[0];
-
-// What the person chooses for this computer: off until asked for.
-const autostart = state(false, { save: 'startWithSystem', autostart: true });
-const isDefault = state(false, { save: 'isDefault', associate: true });
 
 function Header({ title, subtitle }: { title: unknown; subtitle?: unknown }) {
   return (
