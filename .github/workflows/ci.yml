@@ -10,7 +10,7 @@ permissions:
 
 env:
   # The forge commit the app is built with: change it on purpose, so a build can be repeated.
-  FORGE_REF: f9433bceec657bb581e2202353863f5dce61e4ae
+  FORGE_REF: 7fe8a7903140048d0aeba3bde83c460486517c4f
 
 jobs:
   build:
