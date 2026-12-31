@@ -4,11 +4,11 @@ import add from '../icons/add.svg';
 import addUrl from '../icons/add-url.svg';
 import create from '../icons/create.svg';
 import remove from '../icons/remove.svg';
-import start from '../icons/start.svg';
-import pause from '../icons/pause.svg';
-import stop from '../icons/stop.svg';
-import moveUp from '../icons/move-up.svg';
-import moveDown from '../icons/move-down.svg';
+import startIcon from '../icons/start.svg';
+import pauseIcon from '../icons/pause.svg';
+import stopIcon from '../icons/stop.svg';
+import moveUpIcon from '../icons/move-up.svg';
+import moveDownIcon from '../icons/move-down.svg';
 import preferences from '../icons/preferences.svg';
 import Details from './main/Details.tsx';
 import List from './main/List.tsx';
@@ -16,8 +16,8 @@ import Search from './main/Search.tsx';
 import Sidebar from './main/Sidebar.tsx';
 import StatusBar from './main/StatusBar.tsx';
 import {
-  canPause, canStart, off, openAddLink, openAddTorrent, openCreateTorrent, openPreferences, openRemove, picked, searchRow,
-  section, toolbar,
+  canMoveDown, canMoveUp, canPause, canStart, canStop, hasPick, moveDown, moveUp, openAddLink, openAddTorrent,
+  openCreateTorrent, openPreferences, pause, removeTorrent, searchRow, section, start, stop, toolbar,
 } from './main/view.ts';
 import './Main.css';
 
@@ -33,14 +33,14 @@ export default function Main() {
             <view class="gap" />
             <button class="tool" icon={create} onClick={openCreateTorrent} />
             <view class="gap" />
-            <button class="tool" icon={remove} enabled={picked} onClick={openRemove} />
+            <button class="tool" icon={remove} enabled={hasPick} onClick={removeTorrent} />
             <view class="gap" />
-            <button class="tool" icon={start} enabled={canStart} />
-            <button class="tool" icon={pause} enabled={canPause} />
-            <button class="tool" icon={stop} enabled={canPause} />
+            <button class="tool" icon={startIcon} enabled={canStart} onClick={start} />
+            <button class="tool" icon={pauseIcon} enabled={canPause} onClick={pause} />
+            <button class="tool" icon={stopIcon} enabled={canStop} onClick={stop} />
             <view class="gap" />
-            <button class="tool" icon={moveUp} enabled={off} />
-            <button class="tool" icon={moveDown} enabled={off} />
+            <button class="tool" icon={moveUpIcon} enabled={canMoveUp} onClick={moveUp} />
+            <button class="tool" icon={moveDownIcon} enabled={canMoveDown} onClick={moveDown} />
             <view class="gap" />
             <button class="tool" icon={preferences} onClick={openPreferences} />
             <view class="space" />

@@ -1,12 +1,12 @@
 // The right-click menus of the sidebar (M15) and of the status bar (M14).
 import { __, _x, choice, is, raw } from 'forge';
 import {
-  canPause, canStart, off, openAddTorrent, openFeed, openFeedRules, openNewLabel, openProperties, openRemove,
-  openTransferBar, picked,
+  canMoveDown, canMoveUp, canPause, canStart, canStop, hasPick, moveDown, moveUp, off, openAddTorrent, openFeed,
+  openFeedRules, openNewLabel, openProperties, openTransferBar, pause, removeTorrent, start, stop,
 } from './view.ts';
 
 // M06, the menu of a torrent (docs/rea/main-window.md, Context menu of a torrent). What needs the engine or a
-// window of the system is disabled; the rest follows the state of the picked row.
+// window of the system is disabled; the rest is as the program says of the picked torrent.
 const priority = choice('normal');
 const rowDown = choice('0');
 const rowUp = choice('0');
@@ -14,40 +14,40 @@ const rowUp = choice('0');
 function TorrentItems() {
   return (
     <>
-      <item enabled={canStart}>{_x('&Open', 'action')}</item>
-      <item enabled={picked}>{__('Open &folder')}</item>
+      <item enabled={off}>{_x('&Open', 'action')}</item>
+      <item enabled={off}>{__('Open &folder')}</item>
       <separator />
-      <item enabled={picked}>{__('Copy &magnet link')}</item>
+      <item enabled={off}>{__('Copy &magnet link')}</item>
       <item enabled={off}>{__('Op&en the web page')}</item>
       <separator />
-      <item enabled={picked}>{__('Start no&w')}</item>
-      <item enabled={canStart}>{_x('&Start', 'action')}</item>
-      <item enabled={canPause}>{_x('&Pause', 'action')}</item>
-      <item enabled={canPause}>{_x('S&top', 'action')}</item>
+      <item enabled={off}>{__('Start no&w')}</item>
+      <item enabled={canStart} onClick={start}>{_x('&Start', 'action')}</item>
+      <item enabled={canPause} onClick={pause}>{_x('&Pause', 'action')}</item>
+      <item enabled={canStop} onClick={stop}>{_x('S&top', 'action')}</item>
       <separator />
-      <item enabled={canPause}>{__('Move &up')}</item>
-      <item enabled={canPause}>{__('Move dow&n')}</item>
+      <item enabled={canMoveUp} onClick={moveUp}>{__('Move &up')}</item>
+      <item enabled={canMoveDown} onClick={moveDown}>{__('Move dow&n')}</item>
       <menu title={_x('&Label', 'action')}>
-        <item enabled={picked} onClick={openNewLabel}>{__('New label...')}</item>
+        <item enabled={hasPick} onClick={openNewLabel}>{__('New label...')}</item>
       </menu>
       <separator />
       <menu title={__('&Bandwidth')}>
-        <item enabled={picked} checked={is(priority, 'high')}>{_x('&High', 'priority')}</item>
-        <item enabled={picked} checked={is(priority, 'normal')}>{_x('&Normal', 'priority')}</item>
-        <item enabled={picked} checked={is(priority, 'low')}>{_x('&Low', 'priority')}</item>
+        <item enabled={off} checked={is(priority, 'high')}>{_x('&High', 'priority')}</item>
+        <item enabled={off} checked={is(priority, 'normal')}>{_x('&Normal', 'priority')}</item>
+        <item enabled={off} checked={is(priority, 'low')}>{_x('&Low', 'priority')}</item>
         <separator />
-        <LimitMenu limit={rowDown} title={__('&Download limit')} />
-        <LimitMenu limit={rowUp} title={__('&Upload limit')} />
+        <LimitMenu enabled={off} limit={rowDown} title={__('&Download limit')} />
+        <LimitMenu enabled={off} limit={rowUp} title={__('&Upload limit')} />
       </menu>
       <separator />
-      <item enabled={picked} onClick={openRemove}>{_x('&Remove', 'action')}</item>
+      <item enabled={hasPick} onClick={removeTorrent}>{_x('&Remove', 'action')}</item>
       <menu title={__('Remove &and')}>
-        <item enabled={picked} onClick={openRemove}>{__('Delete the &torrent file')}</item>
-        <item enabled={picked} onClick={openRemove}>{__('Delete &both the torrent file and the data')}</item>
-        <item enabled={picked} onClick={openRemove}>{__('Delete the &data')}</item>
+        <item enabled={off}>{__('Delete the &torrent file')}</item>
+        <item enabled={off}>{__('Delete &both the torrent file and the data')}</item>
+        <item enabled={off}>{__('Delete the &data')}</item>
       </menu>
       <separator />
-      <item enabled={canStart}>{__('&Check data again')}</item>
+      <item enabled={off}>{__('&Check data again')}</item>
       <menu title={__('Ad&vanced')}>
         <item enabled={off}>{__('Clear the &bans')}</item>
         <item enabled={off}>{__('Clear the &peers')}</item>
@@ -55,9 +55,9 @@ function TorrentItems() {
         <item onClick={openTransferBar}>{__('Show the floating &transfer bar')}</item>
       </menu>
       <separator />
-      <item enabled={canPause}>{__('Update trac&ker')}</item>
+      <item enabled={off}>{__('Update trac&ker')}</item>
       <separator />
-      <item enabled={picked} onClick={openProperties}>{__('Propert&ies')}</item>
+      <item enabled={hasPick} onClick={openProperties}>{__('Propert&ies')}</item>
     </>
   );
 }
@@ -104,12 +104,12 @@ const down = choice('0', { save: 'quickDownLimit' });
 const up = choice('0', { save: 'quickUpLimit' });
 const speeds = [25, 40, 45, 50, 55, 60, 75, 100, 150, 200, 250, 500, 750, 1000];
 
-function LimitMenu({ limit, title }) {
+function LimitMenu({ limit, title, enabled }) {
   return (
     <menu title={title}>
-      <item checked={is(limit, '0')}>{_x('Unlimited', 'speed')}</item>
+      <item enabled={enabled} checked={is(limit, '0')}>{_x('Unlimited', 'speed')}</item>
       <separator />
-      {speeds.map((speed) => <item checked={is(limit, `${speed}`)}>{raw(`${speed} kB/s`)}</item>)}
+      {speeds.map((speed) => <item enabled={enabled} checked={is(limit, `${speed}`)}>{raw(`${speed} kB/s`)}</item>)}
     </menu>
   );
 }
