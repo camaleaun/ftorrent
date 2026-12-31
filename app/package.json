@@ -24,7 +24,7 @@
       "allowUnused": true
     },
     "windows": {
-      "compress": "lzms"
+      "compress": "upx"
     }
   }
 }
