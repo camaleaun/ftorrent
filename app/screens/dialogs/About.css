@@ -1,1 +1,10 @@
-.d09-window { width: 313px; height: 311px; }
+.d09-window { width: 313px; height: 311px; padding: 0; gap: 0; align-items: stretch; }
+.d09-head { padding: 16px; gap: 6px; align-items: center; }
+.d09-logo { width: 64px; height: 64px; }
+.d09-name { font-size: 18px; font-weight: bold; }
+.d09-rule { height: 1px; background: line; }
+.d09-body { flex: 1; padding: 14px 16px; gap: 10px; align-items: stretch; }
+.d09-text { white-space: normal; text-align: center; }
+.d09-footer { flex-direction: row; padding: 10px 12px; gap: 8px; align-items: center; }
+.d09-space { flex: 1; }
+.d09-button { width: 88px; height: 26px; }

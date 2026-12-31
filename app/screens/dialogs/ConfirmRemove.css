@@ -1,1 +1,7 @@
-.d10-window { width: 360px; height: 123px; }
+.d10-window { width: 360px; height: 123px; padding: 10px 12px; gap: 6px; align-items: stretch; }
+.d10-line { flex-direction: row; gap: 10px; align-items: center; }
+.d10-glyph { width: 32px; height: 32px; }
+.d10-question { flex: 1; white-space: normal; }
+.d10-space { flex: 1; }
+.d10-buttons { flex-direction: row; justify-content: end; gap: 10px; }
+.d10-button { width: 88px; height: 26px; }

@@ -1,1 +1,3 @@
-.d13-window { width: 360px; height: 130px; }
+.d13-window { width: 360px; height: 130px; padding: 12px; gap: 8px; align-items: stretch; }
+.d13-buttons { flex-direction: row; justify-content: end; gap: 10px; }
+.d13-button { width: 88px; height: 26px; }

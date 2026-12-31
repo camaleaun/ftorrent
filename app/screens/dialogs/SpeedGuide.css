@@ -1,1 +1,17 @@
-.d07-window { width: 567px; height: 431px; }
+.d07-window { width: 567px; height: 480px; padding: 0; gap: 0; align-items: stretch; }
+.d07-band { height: 32px; padding: 0 14px; flex-direction: row; align-items: center; }
+.d07-title { font-weight: bold; }
+.d07-rule { height: 1px; background: line; }
+.d07-body { flex: 1; padding: 8px 14px; gap: 6px; align-items: stretch; }
+.d07-box { padding: 6px 12px; gap: 6px; align-items: stretch; }
+.d07-line { flex-direction: row; gap: 8px; align-items: center; }
+.d07-term { width: 200px; }
+.d07-list { width: 240px; }
+.d07-note { white-space: normal; color: muted-text; }
+.d07-half { width: 170px; }
+.d07-value { width: 60px; }
+.d07-port { width: 70px; }
+.d07-space { flex: 1; }
+.d07-footer { flex-direction: row; padding: 9px 12px; gap: 8px; }
+.d07-button { width: 88px; height: 26px; }
+.d07-wide { width: 130px; height: 26px; }

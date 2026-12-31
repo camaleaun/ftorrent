@@ -1,1 +1,9 @@
-.d04-window { width: 434px; height: 512px; }
+.d04-window { width: 434px; height: 512px; padding: 10px 12px; gap: 8px; align-items: stretch; }
+.d04-box { padding: 8px 12px; gap: 6px; align-items: stretch; }
+.d04-line { flex-direction: row; gap: 8px; align-items: center; }
+.d04-term { width: 96px; }
+.d04-grow { flex: 1; }
+.d04-space { flex: 1; }
+.d04-pieces { width: 130px; }
+.d04-create { width: 180px; height: 26px; }
+.d04-button { width: 88px; height: 26px; }
