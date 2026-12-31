@@ -24,4 +24,7 @@
 @only linux {
   .sheet { background: field; }
 }
+@only windows {
+  .sheet { background: field; }
+}
 .box { padding: 8px 12px; gap: 7px; }
