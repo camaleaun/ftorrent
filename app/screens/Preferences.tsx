@@ -1,5 +1,5 @@
 // The preferences window on its General page (docs/rea/preferences.md). The other pages come when forge has a tree.
-import { __, _x, closeWindow, saveSettings, state } from 'forge';
+import { __, _x, closeWindow, saveSettings, state, unsaved } from 'forge';
 import { autostart, isDefault } from './settings.ts';
 import './Preferences.css';
 
@@ -62,7 +62,7 @@ export default function Preferences() {
         <view class="stretch" />
         <button class="prefs-button" primary onClick={accept}>OK</button>
         <button class="prefs-button" cancel onClick={closeWindow}>Cancel</button>
-        <button class="prefs-button" onClick={saveSettings}>&amp;Apply</button>
+        <button class="prefs-button" enabled={unsaved()} onClick={saveSettings}>&amp;Apply</button>
       </view>
     </view>
   );
