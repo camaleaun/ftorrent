@@ -22,6 +22,10 @@ for (const look of ['light', 'dark']) {
     drive('wait', '1500', 'dump', 'shot', join(folder, `main-${look}.bmp`));
     // An empty text picks the last of the buttons with just an icon: Preferences, after Add, Add link and Create.
     drive('click', '', 'title', 'Preferences', 'wait', '800', 'dump', 'shot', join(folder, `preferences-${look}.bmp`));
+    // Every page of the sidebar: its rows are the buttons at the left edge.
+    const dump = spawnSync(probe, [String(child.pid), 'title', 'Preferences', 'dump'], { encoding: 'utf8', timeout: 30000 }).stdout.split(/\r?\n/);
+    const rows = dump.map((line) => line.split(' ')).filter((part) => part[0] === 'Button' && Number(part[1]) < 24 && Number(part[3]) > 100).map((part) => part.slice(6).join(' '));
+    rows.forEach((row, i) => drive('title', 'Preferences', 'tick', row, 'wait', '300', 'dump', 'shot', join(folder, `page-${String(i).padStart(2, '0')}-${look}.bmp`)));
   } finally {
     child.kill();
   }

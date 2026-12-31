@@ -45,7 +45,7 @@ jobs:
         run: |
           shopt -s nullglob
           files=(dist/*.dmg dist/*.zip dist/*.exe dist/*.deb dist/*.rpm dist/*.tar.gz dist/*.snap)
-          node scripts/size.mjs "${files[@]}" | tee size.md
+          node scripts/size.mjs --report-only=.exe "${files[@]}" | tee size.md
           cat size.md >> "$GITHUB_STEP_SUMMARY"
       # Pictures of the screens of the Windows app, to be looked at.
       - if: matrix.name == 'windows-x86_64'
