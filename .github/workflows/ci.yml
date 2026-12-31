@@ -22,6 +22,7 @@ jobs:
           - { os: windows-11-arm, target: windows, name: windows-arm64 }
     runs-on: ${{ matrix.os }}
     env:
+      _CL_: /D_USE_STD_VECTOR_ALGORITHMS=0
       _LINK_: /MAP:${{ github.workspace }}\ftorrent.map
     steps:
       - uses: actions/checkout@v4
@@ -59,6 +60,7 @@ jobs:
         run: |
           for /f "usebackq tokens=*" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath`) do call "%%i\VC\Auxiliary\Build\vcvars64.bat"
           set "_LINK_="
+          set "_CL_="
           cl /nologo /std:c++20 /EHsc forge-probe\test\gen\fixtures\win_probe.cpp user32.lib gdi32.lib /Fe:probe.exe
           for %%f in (dist\*.exe) do node scripts\capture.mjs "%%f" probe.exe captures
       - if: matrix.name == 'windows-x86_64'
