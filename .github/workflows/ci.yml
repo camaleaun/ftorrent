@@ -36,7 +36,7 @@ jobs:
           ref: ${{ env.FORGE_REF }}
           path: forge
       - name: Test the scripts, the screens and the simulation
-        run: node --test scripts/size.test.mjs scripts/screens.test.mjs scripts/simulation.test.mjs
+        run: node --test scripts/size.test.mjs scripts/screens.test.mjs scripts/simulation.test.mjs scripts/setup.test.mjs
         env:
           FORGE_DIR: forge
       # The .msi and the AppImage are not made: on Windows the .exe is the download and installs itself.

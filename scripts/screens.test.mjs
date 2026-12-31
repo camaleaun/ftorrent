@@ -133,7 +133,7 @@ describe('given the app built from the screens', { skip: !forge && 'FORGE_DIR is
   it('when the version is final, then the simulation stays out and the screens are of an app without torrents', async () => {
     const dir = mkdtempSync(join(tmpdir(), 'ftorrent-final-'));
     try {
-      for (const folder of ['app', 'assets', 'languages']) cpSync(join(root, folder), join(dir, folder), { recursive: true });
+      for (const folder of ['app', 'assets', 'languages', 'LICENSE']) cpSync(join(root, folder), join(dir, folder), { recursive: true });  // the license screen reads it
       const file = join(dir, 'app/package.json');
       const pkg = JSON.parse(readFileSync(file, 'utf8'));
       assert.equal(forgeOf.loadNative(app, pkg.version).files.length, 1);
