@@ -119,7 +119,6 @@ Unlimited	Sem limite
 Remove &and	Remover &e
 Delete the &torrent file	Apagar o arquivo &torrent
 Delete the &data	Apagar os &dados
-Delete the torrent file and &the data	Apagar o torrent e &os dados
 &Check data again	&Conferir os dados de novo
 Update trac&ker	Atualizar o trac&ker
 Propert&ies	Pr&opriedades
@@ -312,6 +311,13 @@ Clear the &bans	Limpar os &bloqueios
 Clear the &peers	Limpar os &peers
 Change the &folder...	Mudar a p&asta...
 Show the floating &transfer bar	Mostrar a barra &flutuante
+
+# M05 to M13, list and tabs
+@context
+Delete &both the torrent file and the data	Apagar o torrent e &os dados
+@context file priority
+Normal	Normal
+@context
 
 # M07 General tab
 @context

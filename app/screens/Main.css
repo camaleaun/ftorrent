@@ -1,16 +1,16 @@
-/* docs/rea/main-window.md, Regions: sidebar 150, toolbar 30, column header 24, details 169, status bar 23. */
+/* docs/rea/main-window.md, Regions: sidebar 150, toolbar 30, details 169, status bar 23. */
 .main { flex: 1; flex-direction: row; gap: 0; padding: 0; align-items: stretch; }
 .pane { flex: 1; gap: 0; align-items: stretch; }
 .toolbar { flex-direction: row; height: 38px; padding: 6px 8px; gap: 4px; align-items: center; }
 .gap { width: 10px; }
 .tool { width: 34px; height: 26px; }
-.head { flex-direction: row; height: 24px; padding: 4px 8px; gap: 8px; }
-.name { flex: 1; }
-.narrow { width: 48px; }
-.cell { width: 56px; }
-.wide { width: 160px; }
 .rule { height: 1px; background: line; }
-.list { flex: 1; }
+.m05-block { flex: 1; gap: 0; align-items: stretch; }
+.m05-list { flex: 1; }
+/* Without torrents, only the header, and the line that says how to begin. */
+.m05-empty { height: 24px; }
+.m05-note { padding: 16px; }
+.m16-head { height: 24px; }
 .m01-block { gap: 0; align-items: stretch; }
 .m01-content { flex: 1; gap: 0; align-items: stretch; }
 .space { flex: 1; }

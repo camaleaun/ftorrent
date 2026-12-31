@@ -1,4 +1,4 @@
-// The detail tabs (M07 to M13), still empty: nothing can be picked in the list.
+// M07 to M13, the detail tabs. Each sample torrent has its own views and tables, shown while its row is picked.
 import { __, _x, is } from 'forge';
 import general from '../../icons/tab-general.svg';
 import trackers from '../../icons/tab-trackers.svg';
@@ -7,8 +7,28 @@ import pieces from '../../icons/tab-pieces.svg';
 import files from '../../icons/tab-files.svg';
 import speed from '../../icons/tab-speed.svg';
 import log from '../../icons/tab-log.svg';
-import { details, tab } from './view.ts';
+import { samples } from '../sample.ts';
+import General from './General.tsx';
+import Log from './Log.tsx';
+import Speed from './Speed.tsx';
+import { Files, Peers, Pieces, Trackers } from './Tables.tsx';
+import { details, tab, torrent } from './view.ts';
 import './Details.css';
+
+function Chosen({ name, of: Content }) {
+  return (
+    <view class="m07-fill" visible={is(tab, name)}>
+      <view class="m07-note" visible={is(torrent, 'none')}>
+        <text class="muted">{__('Choose a torrent to see its details.')}</text>
+      </view>
+      {samples.map((one) => (
+        <view class="m07-fill" visible={is(torrent, one.id)}>
+          <Content sample={one} />
+        </view>
+      ))}
+    </view>
+  );
+}
 
 export default function Details() {
   return (
@@ -25,7 +45,17 @@ export default function Details() {
         <view class="space" />
       </view>
       <view class="m07-page">
-        <text class="muted" visible={is(tab, 'general')}>Choose a torrent to see its details.</text>
+        <Chosen name="general" of={General} />
+        <Chosen name="trackers" of={Trackers} />
+        <Chosen name="peers" of={Peers} />
+        <Chosen name="pieces" of={Pieces} />
+        <Chosen name="files" of={Files} />
+        <view class="m07-fill" visible={is(tab, 'speed')}>
+          <Speed />
+        </view>
+        <view class="m07-fill" visible={is(tab, 'log')}>
+          <Log />
+        </view>
       </view>
     </view>
   );

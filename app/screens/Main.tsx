@@ -1,6 +1,5 @@
-// The regions of docs/rea/main-window.md. The list only has its header until there are tables; the other parts are
-// in main/.
-import { __, _x, is, not, state } from 'forge';
+// The regions of docs/rea/main-window.md; the parts are in main/.
+import { __, _x, is, not } from 'forge';
 import add from '../icons/add.svg';
 import addUrl from '../icons/add-url.svg';
 import create from '../icons/create.svg';
@@ -12,13 +11,15 @@ import moveUp from '../icons/move-up.svg';
 import moveDown from '../icons/move-down.svg';
 import preferences from '../icons/preferences.svg';
 import Details from './main/Details.tsx';
+import List from './main/List.tsx';
 import Search from './main/Search.tsx';
 import Sidebar from './main/Sidebar.tsx';
 import StatusBar from './main/StatusBar.tsx';
-import { openAddLink, openAddTorrent, openCreateTorrent, openPreferences, section, toolbar } from './main/view.ts';
+import {
+  canPause, canStart, off, openAddLink, openAddTorrent, openCreateTorrent, openPreferences, openRemove, picked, searchRow,
+  section, toolbar,
+} from './main/view.ts';
 import './Main.css';
-
-const off = state(false);
 
 export default function Main() {
   return (
@@ -32,11 +33,11 @@ export default function Main() {
             <view class="gap" />
             <button class="tool" icon={create} onClick={openCreateTorrent} />
             <view class="gap" />
-            <button class="tool" icon={remove} enabled={off} />
+            <button class="tool" icon={remove} enabled={picked} onClick={openRemove} />
             <view class="gap" />
-            <button class="tool" icon={start} enabled={off} />
-            <button class="tool" icon={pause} enabled={off} />
-            <button class="tool" icon={stop} enabled={off} />
+            <button class="tool" icon={start} enabled={canStart} />
+            <button class="tool" icon={pause} enabled={canPause} />
+            <button class="tool" icon={stop} enabled={canPause} />
             <view class="gap" />
             <button class="tool" icon={moveUp} enabled={off} />
             <button class="tool" icon={moveDown} enabled={off} />
@@ -46,29 +47,26 @@ export default function Main() {
           </view>
           <view class="rule" />
         </view>
-        <view class="m01-content" visible={is(section, 'search')}>
-          <Search />
-        </view>
-        <view class="m01-content m01-note" visible={is(section, 'feeds')}>
-          <text>No feeds yet. Add one from the File menu.</text>
-        </view>
-        <view class="m01-content" visible={not(is(section, 'search'))}>
-          <view class="m01-content" visible={not(is(section, 'feeds'))}>
-            <view class="head gray-band">
-              <text class="name">Name</text>
-              <text class="narrow">{_x('Queue', 'column')}</text>
-              <text class="cell">Size</text>
-              <text class="cell">{_x('Done', 'column')}</text>
-              <text class="cell">Status</text>
-              <text class="cell">Seeds</text>
-              <text class="cell">{_x('Peers', 'column')}</text>
-              <text class="wide">Down speed</text>
-              <text class="wide">Up speed</text>
-            </view>
+        <view class="m01-block" visible={searchRow}>
+          <view class="m01-block" visible={is(section, 'search')}>
+            <Search />
             <view class="rule" />
-            <view class="list" />
-            <Details />
           </view>
+        </view>
+        <view class="m01-content" visible={is(section, 'feeds')}>
+          <table class="m16-head">
+            <column width={300}>{__('Name')}</column>
+            <column width={150}>{_x('Feed', 'column')}</column>
+            <column width={130}>{_x('Published', 'column')}</column>
+            <column width={110}>{__('Status')}</column>
+          </table>
+          <view class="m01-note">
+            <text>{__('No feeds yet. Add one from the File menu.')}</text>
+          </view>
+        </view>
+        <view class="m01-content" visible={not(is(section, 'feeds'))}>
+          <List />
+          <Details />
         </view>
         <StatusBar />
       </view>
