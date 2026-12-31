@@ -8,7 +8,8 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const native = fileURLToPath(new URL('../app/native', import.meta.url));
-const compiler = ['clang++', 'g++'].find((name) => spawnSync(name, ['--version']).status === 0);
+// One that builds with the standard library it finds: a clang++ can be too old for the headers of Visual Studio.
+const compiler = ['clang++', 'g++'].find((name) => spawnSync(name, ['-std=c++20', '-fsyntax-only', '-x', 'c++', '-'], { input: '#include <algorithm>\n#include <string>\n' }).status === 0);
 const dir = mkdtempSync(join(tmpdir(), 'ftorrent-simulation-'));
 const program = join(dir, 'simulation.exe');
 after(() => rmSync(dir, { recursive: true, force: true }));
@@ -28,8 +29,9 @@ const queue = (seen) => seen.torrents.map((one) => one.cells[1]);
 const enabled = (seen) => ['canStart', 'canPause', 'canStop', 'canMoveUp', 'canMoveDown'].filter((name) => seen[name]);
 const counts = (seen) => ['All', 'Downloading', 'Completed', 'Active', 'Inactive'].map((name) => seen[`count${name}`]).join(' ');
 
-describe('given the three made-up torrents', { skip: !compiler && 'no C++ compiler' }, () => {
+describe('given the three made-up torrents', { skip: !compiler && !process.env.CI && 'no C++ compiler' }, () => {
   before(() => {
+    assert.ok(compiler, 'no C++ compiler');
     const built = spawnSync(compiler, [
       '-std=c++20', '-Os', '-fno-exceptions', '-fno-rtti', '-Wall', '-Wextra', '-Werror', '-Wmissing-declarations',
       '-I', join(native, 'tests'), join(native, 'simulation.cpp'), join(native, 'tests/print_simulation.cpp'), '-o', program,
