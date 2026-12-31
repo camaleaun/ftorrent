@@ -29,6 +29,8 @@ Check for &updates	Procurar &atualizações
 &About fTorrent	&Sobre o fTorrent
 
 # Sidebar
+@context
+Torrents	Torrents
 @context torrents
 All	Todos
 Downloading	Baixando
@@ -198,6 +200,12 @@ Scheduler	Agendador
 Advanced	Avançado
 
 # Preferences, pages
+@context
+Language	Idioma
+Privacy	Privacidade
+Check this every time fTorrent opens	Conferir isso sempre que o fTorrent abrir
+Offer test versions too	Oferecer também versões de teste
+Send detailed information when checking for updates (always anonymous)	Enviar informações detalhadas ao procurar atualizações (sempre anônimas)
 Language:	Idioma:
 Same as Windows	O mesmo do Windows
 Start with Windows	Iniciar com o Windows
