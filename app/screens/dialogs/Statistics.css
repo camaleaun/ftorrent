@@ -1,1 +1,10 @@
-.d08-window { width: 490px; height: 402px; }
+.d08-window { width: 490px; height: 500px; padding: 10px 12px; gap: 8px; align-items: stretch; }
+.d08-box { padding: 6px 12px; gap: 2px; align-items: stretch; }
+.d08-line { flex-direction: row; gap: 8px; }
+.d08-term { width: 280px; }
+.d08-columns { flex-direction: row; gap: 16px; }
+.d08-column { flex: 1; gap: 2px; }
+.d08-short { width: 170px; }
+.d08-space { flex: 1; }
+.d08-buttons { flex-direction: row; justify-content: end; }
+.d08-button { width: 88px; height: 26px; }
