@@ -1,0 +1,16 @@
+.p09-week { flex-direction: row; gap: 8px; align-items: start; }
+.p09-days { width: 40px; gap: 0; align-items: stretch; }
+.p09-day { height: 20px; font-size: 11px; }
+.p09-grid { width: 456px; height: 140px; }
+.p09-on { color: #3fa34d; }
+.p09-off { color: line; }
+.p09-legend { flex-direction: row; gap: 16px; padding: 4px 0 0 48px; }
+.p09-key { flex-direction: row; gap: 6px; align-items: center; }
+.p09-swatch { width: 12px; height: 12px; border-radius: 2px; }
+.p09-full { background: #3fa34d; }
+.p09-limited { background: #e3a21a; }
+.p09-stopped { background: #d0453e; }
+.p09-share { background: #3778c2; }
+.p09-row { flex-direction: row; gap: 8px; align-items: center; }
+.p09-label { width: 200px; }
+.p09-number { width: 80px; }

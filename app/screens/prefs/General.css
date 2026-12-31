@@ -1,3 +1,7 @@
 .box { padding: 8px 12px; gap: 7px; }
 .pair { flex-direction: row; gap: 8px; align-items: center; }
 .language-list { width: 260px; }
+.p01-button { width: 150px; height: 24px; }
+.p01-wide-button { width: 180px; height: 24px; }
+.p01-input { width: 110px; }
+.p01-box { padding: 5px 12px; gap: 4px; }

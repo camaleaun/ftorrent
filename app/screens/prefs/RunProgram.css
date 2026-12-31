@@ -1,0 +1,5 @@
+.p15-marks { flex-direction: row; gap: 24px; align-items: start; }
+.p15-column { gap: 6px; }
+.p15-row { flex-direction: row; gap: 8px; }
+.p15-mark { width: 28px; font-weight: bold; }
+.p15-note { white-space: normal; }

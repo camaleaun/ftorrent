@@ -1,0 +1,5 @@
+.p10-row { flex-direction: row; gap: 8px; align-items: center; }
+.p10-label { width: 90px; }
+.p10-input { width: 180px; }
+.p10-number { width: 80px; }
+.p10-note { white-space: normal; }

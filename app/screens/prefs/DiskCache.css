@@ -1,0 +1,4 @@
+.p14-note { white-space: normal; }
+.p14-row { flex-direction: row; gap: 8px; align-items: center; }
+.p14-number { width: 80px; }
+.p14-children { padding-inline-start: 18px; gap: 7px; }
