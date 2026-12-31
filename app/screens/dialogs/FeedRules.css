@@ -1,4 +1,4 @@
-.d05-window { width: 609px; height: 480px; padding: 0; gap: 0; align-items: stretch; }
+.d05-window { width: 680px; height: 480px; padding: 0; gap: 0; align-items: stretch; }
 .d05-tabs { flex-direction: row; padding: 6px 12px; gap: 4px; }
 .d05-tab { width: 110px; }
 .d05-rule { height: 1px; background: line; }

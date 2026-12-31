@@ -8,7 +8,7 @@ export default function Messages() {
       <text class="d14-text">fTorrent does not look for updates yet.</text>
       <view class="d14-space" />
       <view class="d14-buttons">
-        <button class="d14-button" primary cancel onClick={closeWindow}>OK</button>
+        <button class="d14-button" cancel onClick={closeWindow}>OK</button>
       </view>
     </window>
   );
