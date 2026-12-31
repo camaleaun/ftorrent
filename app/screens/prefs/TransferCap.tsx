@@ -11,6 +11,9 @@ const period = choice('31', { save: 'capDays' });
 const counted = choice('both', { save: 'capCounts' });
 const days = Array.from({ length: 31 }, (_, index) => index + 1);
 
+// For what nothing does yet.
+const later = state(false);
+
 export const title = __('Transfer cap');
 
 export default function TransferCap() {
@@ -56,7 +59,7 @@ export default function TransferCap() {
           <text>{raw('0 B')}</text>
         </view>
         <view class="pf-row">
-          <button>Clear the count</button>
+          <button enabled={later}>Clear the count</button>
         </view>
       </group>
     </Frame>

@@ -24,6 +24,9 @@ const address = state('');
 const user = state('');
 const password = state('');
 
+// For what nothing does yet.
+const later = state(false);
+
 export const title = __('Connection');
 
 export default function Connection() {
@@ -33,7 +36,7 @@ export default function Connection() {
         <view class="pf-row">
           <text>Port:</text>
           <input class="pf-number" value={port} />
-          <button>Choose another port</button>
+          <button enabled={later}>Choose another port</button>
         </view>
         <text class="pf-error" visible={invalid(port)}>{range(0, 65535)}</text>
         <view class="pf-cols">

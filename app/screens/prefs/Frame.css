@@ -10,4 +10,5 @@
 .pf-row { flex-direction: row; gap: 8px; align-items: center; }
 .pf-number { width: 72px; }
 .pf-fill { flex: 1; }
-.pf-error { color: #d93025; }
+/* One red for both themes: forge has no dark variant of a fixed color. */
+.pf-error { color: #e5534b; }
