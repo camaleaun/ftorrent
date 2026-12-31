@@ -101,6 +101,12 @@ describe('given the setup screens', { skip: !forge && 'FORGE_DIR is not set' }, 
     assert.deepEqual([...seen].sort(), [...ids].sort());
   });
 
+  it('when it installs, then no button of the page can be pressed', () => {
+    const labels = ['&Back', '&Install', 'Cancel'];
+    const found = of.web.step('installing').filter((node) => labels.includes(textOf(node)));
+    assert.deepEqual(found.map((node) => [textOf(node), node.enabledBy && of.web.flag(node.enabledBy).initial]), labels.map((label) => [label, false]));
+  });
+
   it('when any screen is open, then it has one button for Enter and one for Esc', () => {
     for (const target of Object.values(of)) {
       for (const id of target.ids) {

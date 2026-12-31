@@ -15,8 +15,8 @@ export function Header({ title, subtitle }: { title: unknown; subtitle?: unknown
 }
 
 // `buttons` go before Cancel; Back is the first of them when the page has one. With nothing left to cancel, `done`, the
-// only button closes the window.
-export default function Page({ id, title, subtitle, buttons, done, children }: { id: string; title: unknown; subtitle?: unknown; buttons?: unknown; done?: boolean; children: unknown }) {
+// only button closes the window. `cancelWhen` is a state that Cancel follows.
+export default function Page({ id, title, subtitle, buttons, done, cancelWhen, children }: { id: string; title: unknown; subtitle?: unknown; buttons?: unknown; done?: boolean; cancelWhen?: unknown; children: unknown }) {
   return (
     <step id={id}>
       <Header title={title} subtitle={subtitle} />
@@ -28,7 +28,7 @@ export default function Page({ id, title, subtitle, buttons, done, children }: {
         <only windows>
           <view class="apart" />
         </only>
-        {done ? <button class="action" primary cancel onClick={quit}>Close</button> : <button class="action" cancel onClick={quit}>Cancel</button>}
+        {done ? <button class="action" primary cancel onClick={quit}>Close</button> : <button class="action" cancel enabled={cancelWhen} onClick={quit}>Cancel</button>}
       </view>
     </step>
   );

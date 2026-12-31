@@ -18,7 +18,7 @@ export function Installing({ version }: { version: string }) {
     <button class="action" primary onClick={finish} enabled={fixed}>&amp;Install</button>,
   ];
   return (
-    <Page id="installing" title={sprintf(__('fTorrent %s setup'), version)} buttons={buttons}>
+    <Page id="installing" title={sprintf(__('fTorrent %s setup'), version)} buttons={buttons} cancelWhen={fixed}>
       <text>Installing...</text>
       <progress class="setup-bar" indeterminate />
       <button onClick={finish}>{raw('Preview: it worked')}</button>
