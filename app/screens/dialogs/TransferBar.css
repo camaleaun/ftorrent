@@ -1,1 +1,4 @@
-.m19-window { width: 300px; height: 80px; }
+.m19-window { width: 300px; height: 96px; padding: 8px 10px; gap: 6px; align-items: stretch; }
+.m19-line { flex-direction: row; gap: 8px; align-items: center; }
+.m19-name { flex: 1; }
+.m19-button { width: 80px; height: 24px; }

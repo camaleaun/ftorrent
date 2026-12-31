@@ -1,1 +1,9 @@
-.d03-window { width: 450px; height: 296px; }
+.d03-window { width: 450px; height: 296px; padding: 12px; gap: 6px; align-items: stretch; }
+.d03-box { padding: 8px 12px; gap: 6px; align-items: stretch; }
+.d03-line { flex-direction: row; gap: 8px; align-items: center; }
+.d03-term { width: 160px; }
+.d03-grow { flex: 1; }
+.d03-inner { padding: 0 0 0 18px; align-items: stretch; }
+.d03-space { flex: 1; }
+.d03-buttons { flex-direction: row; justify-content: end; gap: 10px; }
+.d03-button { width: 88px; height: 26px; }

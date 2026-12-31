@@ -1,1 +1,5 @@
-.d14-window { width: 360px; height: 130px; }
+.d14-window { width: 360px; height: 130px; padding: 12px; gap: 8px; align-items: stretch; }
+.d14-text { white-space: normal; }
+.d14-space { flex: 1; }
+.d14-buttons { flex-direction: row; justify-content: end; }
+.d14-button { width: 88px; height: 26px; }
