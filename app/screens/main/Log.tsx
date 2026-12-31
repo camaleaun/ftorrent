@@ -32,7 +32,7 @@ export default function Log() {
     <table class="m07-table" group={line} contextMenu={<LogMenu />}>
       <column width={170} />
       <column width={500} />
-      {samples.length > 0 && <row value="start" cells={['[2026-12-31 09:00:00]', sprintf(__('fTorrent %s started'), version)]} />}
+      {samples && <row value="start" cells={['[2026-12-31 09:00:00]', sprintf(__('fTorrent %s started'), version)]} />}
     </table>
   );
 }

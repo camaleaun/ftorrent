@@ -8,6 +8,12 @@
     "displayName": "fTorrent",
     "appId": "io.github.camaleaun.ftorrent",
     "firewall": true,
+    "native": [
+      {
+        "file": "native/simulation.cpp",
+        "only": "prerelease"
+      }
+    ],
     "languages": "../languages",
     "icon": "../assets/ftorrent-icon.svg",
     "trayIcon": "../assets/ftorrent-tray.svg",

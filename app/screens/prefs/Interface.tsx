@@ -3,7 +3,7 @@ import { __, _x, choice, state } from 'forge';
 import Frame from './Frame.tsx';
 import './Interface.css';
 
-// Exported for the questions that have their own "always ask" box.
+// Exported for the question about removing, which has the same option as its "Always ask" box.
 export const askRemoveTorrents = state(true, { save: 'askRemoveTorrents' });
 const askRemoveTrackers = state(true, { save: 'askRemoveTrackers' });
 const askClose = state(true, { save: 'askClose' });

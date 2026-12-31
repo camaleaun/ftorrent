@@ -1,5 +1,5 @@
-// M07 to M13, the detail tabs. Each sample torrent has its own views and tables, shown while its row is picked.
-import { __, _x, is } from 'forge';
+// M07 to M13, the detail tabs. The first five show the picked torrent, as the program behind the screens gives it.
+import { __, _x, is, not } from 'forge';
 import general from '../../icons/tab-general.svg';
 import trackers from '../../icons/tab-trackers.svg';
 import peers from '../../icons/tab-peers.svg';
@@ -7,25 +7,22 @@ import pieces from '../../icons/tab-pieces.svg';
 import files from '../../icons/tab-files.svg';
 import speed from '../../icons/tab-speed.svg';
 import log from '../../icons/tab-log.svg';
-import { samples } from '../sample.ts';
 import General from './General.tsx';
 import Log from './Log.tsx';
 import Speed from './Speed.tsx';
 import { Files, Peers, Pieces, Trackers } from './Tables.tsx';
-import { details, tab, torrent } from './view.ts';
+import { details, hasPick, tab } from './view.ts';
 import './Details.css';
 
 function Chosen({ name, of: Content }) {
   return (
     <view class="m07-fill" visible={is(tab, name)}>
-      <view class="m07-note" visible={is(torrent, 'none')}>
+      <view class="m07-note" visible={not(hasPick)}>
         <text class="muted">{__('Choose a torrent to see its details.')}</text>
       </view>
-      {samples.map((one) => (
-        <view class="m07-fill" visible={is(torrent, one.id)}>
-          <Content sample={one} />
-        </view>
-      ))}
+      <view class="m07-fill" visible={hasPick}>
+        <Content />
+      </view>
     </view>
   );
 }
