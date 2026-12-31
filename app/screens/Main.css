@@ -1,6 +1,6 @@
 /* docs/rea/main-window.md, Regions: sidebar 150, toolbar 30, column header 24, details 169, status bar 23. */
 .main { flex: 1; flex-direction: row; gap: 0; padding: 0; align-items: stretch; }
-.sidebar { width: 150px; padding: 8px 6px; gap: 2px; align-items: stretch; }
+.sidebar { width: 168px; padding: 8px 6px; gap: 2px; align-items: stretch; }
 .row { flex-direction: row; gap: 6px; padding: 3px 6px; align-items: center; }
 .child { padding: 3px 6px 3px 22px; }
 .selected { background: line; }
@@ -12,7 +12,7 @@
 .tool { width: 34px; height: 26px; }
 .head { flex-direction: row; height: 24px; padding: 4px 8px; gap: 8px; }
 .name { flex: 1; }
-.narrow { width: 34px; }
+.narrow { width: 48px; }
 .cell { width: 56px; }
 .wide { width: 160px; }
 .rule { height: 1px; background: line; }
