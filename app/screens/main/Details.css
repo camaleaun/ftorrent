@@ -1,0 +1,4 @@
+/* docs/rea/main-window.md, Regions: the detail tabs take 169 px. */
+.m07-block { gap: 0; align-items: stretch; }
+.m07-tabs { flex-direction: row; height: 34px; padding: 4px 8px; gap: 4px; }
+.m07-page { height: 135px; padding: 8px 10px; }

@@ -2,6 +2,8 @@ import { _x, raw } from 'forge';
 import './App.css';
 import './screens/Bands.css';
 import Main from './screens/Main.tsx';
+import MenuBar from './screens/main/MenuBar.tsx';
+import QuitQuestion from './screens/main/QuitQuestion.tsx';
 import Preferences from './screens/Preferences.tsx';
 import Setup from './screens/Setup.tsx';
 import AddTorrent from './screens/dialogs/AddTorrent.tsx';
@@ -44,11 +46,13 @@ export const windows = {
   newLabel: NewLabel,
   messages: Messages,
   transferBar: TransferBar,
+  quit: QuitQuestion,
 };
 
 export default function App() {
   return (
     <window title={raw('fTorrent 2.2.1')}>
+      <MenuBar />
       <Main />
     </window>
   );

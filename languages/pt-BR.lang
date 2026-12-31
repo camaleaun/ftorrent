@@ -915,3 +915,9 @@ The file could not be opened: %s	Não foi possível abrir o arquivo: %s
 fTorrent is up to date.	O fTorrent está atualizado.
 Version %s is available. Open the page to download it?	A versão %s está disponível. Abrir a página para baixar?
 The updates could not be checked: %s	Não foi possível procurar atualizações: %s
+
+# M15 Sidebar menus, without shortcut letters
+@context
+Add torrent...	Adicionar torrent...
+Add feed...	Adicionar feed...
+Feed rules...	Regras dos feeds...

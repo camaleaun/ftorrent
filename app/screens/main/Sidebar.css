@@ -1,0 +1,12 @@
+/* docs/rea/main-window.md, Sidebar: three groups, the torrent filters indented under All. */
+.m04-side { flex-direction: row; gap: 0; align-items: stretch; }
+.m04-list { width: 168px; padding: 8px 6px; gap: 2px; align-items: stretch; }
+.m04-group { gap: 2px; align-items: stretch; }
+.m04-child { gap: 2px; padding: 0 0 0 16px; align-items: stretch; }
+.m04-rule { height: 1px; background: line; }
+.split { width: 1px; background: line; }
+
+/* The sidebar is gray too; the other bands are in Bands.css. */
+@only macos {
+  .m04-list { background: field; }
+}
