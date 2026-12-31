@@ -1,9 +1,22 @@
 // What the main window shows, and the windows it opens.
-import { choice, openWindow, state } from 'forge';
+import { choice, is, not, openWindow, state } from 'forge';
+import { samples } from '../sample.ts';
 
 // The row picked in the sidebar and the detail tab. Not saved: the app opens on All and General.
 export const section = choice('all');
 export const tab = choice('general');
+
+// The row picked in the torrent list. 'none' is no row.
+export const torrent = choice('none');
+export const picked = not(is(torrent, 'none'));
+export const off = state(false);
+// On while the picked torrent is in that state. Without the samples no row has it.
+const whenPicked = (of: string) => {
+  const sample = samples.find((one) => one.state === of);
+  return sample ? is(torrent, sample.id) : off;
+};
+export const canStart = whenPicked('finished');
+export const canPause = whenPicked('downloading');
 
 export const toolbar = state(true, { save: 'showToolbar' });
 export const details = state(true, { save: 'showDetails' });

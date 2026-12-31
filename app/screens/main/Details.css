@@ -1,4 +1,26 @@
 /* docs/rea/main-window.md, Regions: the detail tabs take 169 px. */
 .m07-block { gap: 0; align-items: stretch; }
 .m07-tabs { flex-direction: row; height: 34px; padding: 4px 8px; gap: 4px; }
-.m07-page { height: 135px; padding: 8px 10px; }
+.m07-page { height: 135px; gap: 0; align-items: stretch; }
+.m07-fill { flex: 1; gap: 0; align-items: stretch; }
+.m07-note { padding: 8px 10px; }
+.m07-table { flex: 1; }
+
+/* M07 */
+.m07-general { flex: 1; overflow: scroll; padding: 8px 10px; gap: 6px; align-items: stretch; }
+.m07-line { flex-direction: row; gap: 8px; align-items: center; }
+.m07-label { width: 170px; }
+.m07-bar { flex: 1; }
+.m07-value { width: 80px; }
+.m07-columns { flex-direction: row; gap: 8px; align-items: stretch; }
+.m07-column { width: 270px; gap: 4px; align-items: stretch; }
+.m07-last { flex: 1; gap: 4px; align-items: stretch; }
+.m07-name { width: 190px; }
+.m07-short { width: 90px; }
+
+/* M12 */
+.m12-tab { flex: 1; padding: 6px 10px; gap: 4px; align-items: stretch; }
+.m12-line { flex-direction: row; gap: 8px; align-items: center; }
+.m12-graph { width: 600px; height: 70px; }
+.m12-down { color: #00b000; }
+.m12-up { color: #e03030; }
