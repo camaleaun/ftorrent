@@ -262,7 +262,7 @@ Browse...	Procurar...
 @context window title
 Preferences	Preferências
 
-# M02 Barra de menus
+# M02 Menu bar
 @context
 &Narrow toolbar	Barra de ferramentas &estreita
 &Compact sidebar	Barra lateral &compacta
@@ -288,14 +288,14 @@ fTorrent &help	A&juda do fTorrent
 &Frequently asked questions	Perguntas &frequentes
 Fo&rums	Fór&uns
 
-# M03 Barra de ferramentas
+# M03 Toolbar
 @context
 Search the web...	Buscar na web...
 @context accessible name
 Choose the search engine	Escolher o buscador
 @context
 
-# M05 Lista de torrents
+# M05 Torrent list
 @context
 Nothing here yet. Add a torrent file or a magnet link to begin.	Nada aqui ainda. Adicione um arquivo torrent ou um link magnet para começar.
 @context time left
@@ -304,7 +304,7 @@ Nothing here yet. Add a torrent file or a magnet link to begin.	Nada aqui ainda.
 %dm %ds	%dm %ds
 @context
 
-# M06 Menu de contexto do torrent
+# M06 Torrent context menu
 @context
 Op&en the web page	Abrir a página &web
 Ad&vanced	Ava&nçado
@@ -313,7 +313,7 @@ Clear the &peers	Limpar os &peers
 Change the &folder...	Mudar a p&asta...
 Show the floating &transfer bar	Mostrar a barra &flutuante
 
-# M07 Aba Geral
+# M07 General tab
 @context
 Transfer	Transferência
 Time elapsed:	Tempo decorrido:
@@ -332,7 +332,7 @@ Folder:	Pasta:
 Total size:	Tamanho total:
 Identifier:	Identificador:
 
-# M08 Aba Trackers
+# M08 Trackers tab
 @context column
 Next update	Próxima atualização
 Downloaded	Baixado
@@ -348,7 +348,7 @@ Turned off	Desligado
 Add trackers...	Adicionar trackers...
 Remove the tracker	Remover o tracker
 
-# M09 Aba Peers
+# M09 Peers tab
 @context column
 Address	Endereço
 Program	Programa
@@ -358,7 +358,7 @@ Peer speed	Velocidade do peer
 @context
 Nobody is connected right now.	Ninguém está conectado agora.
 
-# M10 Aba Partes
+# M10 Pieces tab
 @context column
 Piece	Parte
 Blocks	Blocos
@@ -372,7 +372,7 @@ fast	rápido
 slow	lento
 @context
 
-# M11 Aba Arquivos
+# M11 Files tab
 @context column
 Path	Caminho
 Pieces	Partes
@@ -382,7 +382,7 @@ Priority	Prioridade
 Do not download	Não baixar
 @context
 
-# M12 Aba Velocidade
+# M12 Speed tab
 @context
 Show:	Mostrar:
 Interval:	Intervalo:
@@ -401,7 +401,7 @@ uTP delay	Atraso do uTP
 One square: %s	Um quadro: %s
 Time, in steps of %s	Tempo, em passos de %s
 
-# M13 Aba Registro
+# M13 Log tab
 @context
 Log &peers	Registrar &peers
 Log &errors	Registrar &erros
@@ -414,14 +414,14 @@ Log DHT &nodes	Registrar os &nós da DHT
 Log DHT &items	Registrar os &itens da DHT
 Log &memory use	Registrar o uso de &memória
 
-# M14 Barra de status
+# M14 Status bar
 @context
 DHT: connecting	DHT: conectando
 DHT: %d node (updating)	DHT: %d nó (atualizando)	DHT: %d nós (atualizando)
 Use the &scheduler	Usar o &agendador
 Use &DHT	Usar a &DHT
 
-# M15 Menus de contexto da barra lateral
+# M15 Sidebar menus
 @context
 Update the feed	Atualizar o feed
 Turn off the feed	Desligar o feed
@@ -429,7 +429,7 @@ Edit the feed...	Editar o feed...
 Delete the feed...	Excluir o feed...
 Clear the feed history	Limpar o histórico do feed
 
-# M16 Visão dos feeds
+# M16 Feeds view
 @context
 No feeds yet. Add one from the File menu.	Nenhum feed ainda. Adicione um pelo menu Arquivo.
 @context column
@@ -438,7 +438,7 @@ Published	Publicado em
 @context
 Download this item	Baixar este item
 
-# M17 Bandeja e saída
+# M17 Tray and exit
 @context
 &Show fTorrent	&Mostrar o fTorrent
 &Pause all	&Pausar todos
@@ -446,18 +446,18 @@ Download this item	Baixar este item
 %s is complete	%s terminou
 Close fTorrent? The transfers stop until you open it again.	Fechar o fTorrent? As transferências param até você abrir de novo.
 
-# M18 Painel de busca na web
+# M18 Web search pane
 @context
 Search the web	Buscar na web
 The results open in your browser.	Os resultados abrem no seu navegador.
 There is no search engine yet. Add one in the preferences.	Ainda não há buscador. Adicione um nas preferências.
 
-# M19 Barra flutuante
+# M19 Floating bar
 @context accessible name
 Progress of %s	Andamento de %s
 @context
 
-# P00 Moldura e árvore de páginas
+# P00 Preferences frame
 @context page
 Web access	Acesso web
 Playback	Reprodução
@@ -467,7 +467,7 @@ Run a program	Executar um programa
 @context
 Type a whole number from %d to %d.	Digite um número inteiro de %d a %d.
 
-# P01 Geral
+# P01 Preferences General
 @context
 While downloading	Ao baixar
 More languages...	Mais idiomas...
@@ -484,7 +484,7 @@ Send details with the update check: version and system (anonymous)	Enviar detalh
 Install IPv6/Teredo	Instalar IPv6/Teredo
 IPv6 already works on this computer.	O IPv6 já funciona neste computador.
 
-# P02 Interface
+# P02 Preferences Interface
 @context
 Lists and questions	Listas e perguntas
 Tray icon	Ícone na bandeja
@@ -514,7 +514,7 @@ Start or stop	Iniciar ou parar
 Open the folder	Abrir a pasta
 @context
 
-# P03 Pastas
+# P03 Preferences Folders
 @context
 Downloaded files	Arquivos baixados
 Torrent files	Arquivos torrent
@@ -531,7 +531,7 @@ Choose a folder	Escolher uma pasta
 @context
 This folder does not exist or cannot be written to.	Esta pasta não existe ou não aceita gravação.
 
-# P04 Conexão
+# P04 Preferences Connection
 @context
 Incoming connections	Conexões de entrada
 Proxy	Proxy
@@ -556,7 +556,7 @@ Never look up names on this computer	Nunca procurar nomes neste computador
 Turn off what could identify you	Desligar o que poderia identificar você
 Refuse connections that the proxy cannot carry	Recusar conexões que o proxy não consegue levar
 
-# P05 Banda
+# P05 Preferences Bandwidth
 @context
 Upload	Upload
 Download	Download
@@ -571,7 +571,7 @@ Connections for each torrent:	Conexões por torrent:
 Uploads at once for each torrent:	Envios ao mesmo tempo por torrent:
 Allow more uploads when there is speed left over	Permitir mais envios quando sobrar velocidade
 
-# P06 BitTorrent
+# P06 Preferences BitTorrent
 @context
 Finding people	Encontrar pessoas
 Encryption	Criptografia
@@ -591,7 +591,7 @@ Required	Obrigatória
 @context
 Accept incoming connections without encryption	Aceitar conexões de entrada sem criptografia
 
-# P07 Limite de dados
+# P07 Preferences Transfer cap
 @context
 Limit the data in a period	Limitar os dados em um período
 Limit	Limite
@@ -608,7 +608,7 @@ Total:	Total:
 Clear the count	Zerar a contagem
 The data limit was reached. Transfers are stopped.	O limite de dados foi atingido. As transferências estão paradas.
 
-# P08 Fila
+# P08 Preferences Queue
 @context
 At the same time	Ao mesmo tempo
 How long to share	Até quando compartilhar
@@ -620,7 +620,7 @@ Minimum time (minutes):	Tempo mínimo (minutos):
 Sharing comes before downloading	Compartilhar vem antes de baixar
 Limit the upload to (0: stop):	Limitar o upload a (0: parar):
 
-# P09 Agendador
+# P09 Preferences Scheduler
 @context
 Use the schedule	Usar o agendamento
 Week	Semana
@@ -645,7 +645,7 @@ Sun	Dom
 @context
 %s, %s: %s	%s, %s: %s
 
-# P10 Acesso web
+# P10 Preferences Web access
 @context
 Allow control from a web browser	Permitir controle por um navegador
 Sign in	Entrada
@@ -655,14 +655,14 @@ Use another port:	Usar outra porta:
 Only from these addresses (separated by commas):	Só destes endereços (separados por vírgula):
 Anyone on your network can try to sign in. Do not open this port to the internet.	Qualquer pessoa na sua rede pode tentar entrar. Não abra esta porta para a internet.
 
-# P11 Reprodução
+# P11 Preferences Playback
 @context
 Play files from fTorrent	Tocar arquivos pelo fTorrent
 Player	Player
 Use the player of the system	Usar o player do sistema
 %1 is the place of the file in the command.	%1 é o lugar do arquivo no comando.
 
-# P12 Avançado
+# P12 Preferences Advanced
 @context
 These options can break fTorrent. Change them only if you know what they do.	Estas opções podem atrapalhar o fTorrent. Mude só se souber o que fazem.
 @context column
@@ -677,7 +677,7 @@ Back to the default	Voltar ao padrão
 Set	Definir
 This option has no effect in this version.	Esta opção não tem efeito nesta versão.
 
-# P13 Avançado: extras da interface
+# P13 Preferences Interface extras
 @context
 Speeds in the menus	Velocidades nos menus
 Labels that are always there	Etiquetas sempre presentes
@@ -688,7 +688,7 @@ Separated by |	Separadas por |
 Search engines (one per line: name|address)	Buscadores (um por linha: nome|endereço)
 Line %d is not a name and an https address.	A linha %d não é um nome e um endereço https.
 
-# P14 Avançado: cache de disco
+# P14 Preferences Disk cache
 @context
 Writing	Escrita
 Reading	Leitura
@@ -705,7 +705,7 @@ Grow when the cache is too small	Crescer quando o cache for pequeno demais
 Do not use the Windows cache for writes	Não usar o cache do Windows nas escritas
 Do not use the Windows cache for reads	Não usar o cache do Windows nas leituras
 
-# P15 Avançado: executar um programa
+# P15 Preferences Run a program
 @context
 When a torrent finishes:	Quando um torrent terminar:
 When a torrent changes state:	Quando um torrent mudar de estado:
@@ -722,7 +722,7 @@ identifier in hexadecimal	identificador em hexadecimal
 @context
 The state adds these numbers: started 1, checking 2, start after checking 4, checked 8, error 16, paused 32, automatic 64, loaded 128	O estado soma estes números: iniciado 1, conferindo 2, iniciar depois de conferir 4, conferido 8, erro 16, pausado 32, automático 64, carregado 128
 
-# D01 Adicionar torrent
+# D01 Add torrent
 @context
 Label:	Etiqueta:
 Name:	Nome:
@@ -735,7 +735,7 @@ There is not enough space on the disk.	Não há espaço suficiente no disco.
 This torrent is already in the list.	Este torrent já está na lista.
 Reading the magnet link...	Lendo o link magnet...
 
-# D02 Adicionar por link
+# D02 Add from a link
 @context window title
 Add from a link	Adicionar por link
 @context
@@ -743,7 +743,7 @@ This is not a torrent address or a magnet link.	Isto não é um endereço de tor
 The file could not be downloaded: %s	Não foi possível baixar o arquivo: %s
 The link does not use HTTPS. Download it anyway?	O link não usa HTTPS. Baixar mesmo assim?
 
-# D03 Adicionar e editar feed
+# D03 Add and edit a feed
 @context window title
 Add a feed	Adicionar um feed
 Edit the feed	Editar o feed
@@ -756,7 +756,7 @@ Let me choose what to download	Deixar que eu escolha o que baixar
 Download everything that appears	Baixar tudo o que aparecer
 Skip episodes I already have	Pular episódios que já tenho
 
-# D04 Criar torrent
+# D04 Create torrent
 @context
 Add a file...	Adicionar um arquivo...
 Add a folder...	Adicionar uma pasta...
@@ -768,7 +768,7 @@ Creating the torrent...	Criando o torrent...
 The torrent could not be created: %s	Não foi possível criar o torrent: %s
 Stop creating the torrent?	Parar de criar o torrent?
 
-# D05 Regras dos feeds: aba Regras
+# D05 Feed rules
 @context window title
 Feed rules	Regras dos feeds
 @context tab
@@ -805,7 +805,7 @@ Download only once	Baixar só uma vez
 Start again	Recomeçar
 Label for the new torrents:	Etiqueta dos torrents novos:
 
-# D06 Regras dos feeds: aba Histórico
+# D06 Feed history
 @context tab
 History	Histórico
 @context column
@@ -814,7 +814,7 @@ Downloaded on	Baixado em
 @context
 Nothing was downloaded by the rules yet.	Nada foi baixado pelas regras ainda.
 
-# D07 Guia de velocidade
+# D07 Speed guide
 @context window title
 Speed guide	Guia de velocidade
 @context
@@ -838,7 +838,7 @@ Test location:	Local do teste:
 The test uses Measurement Lab, a service of other people. It receives your IP address and makes the results public.	O teste usa o Measurement Lab, um serviço de terceiros. Ele recebe o seu endereço IP e torna os resultados públicos.
 Testing the speed...	Testando a velocidade...
 
-# D08 Estatísticas
+# D08 Statistics
 @context window title
 Statistics	Estatísticas
 @context
@@ -863,7 +863,7 @@ Connecting with TCP:	Conectando com TCP:
 Half open:	Meio abertas:
 Greeting:	Em apresentação:
 
-# D09 Sobre
+# D09 About
 @context window title
 About fTorrent	Sobre o fTorrent
 @context
@@ -872,12 +872,12 @@ A small BitTorrent program, made with forge.	Um programa pequeno de BitTorrent, 
 Free and open source, under the MIT licence.	Livre e de código aberto, sob a licença MIT.
 Website	Página
 
-# D10 Confirmações
+# D10 Confirmations
 @context window title
 Remove	Remover
 @context
 
-# D11 Propriedades: aba Geral
+# D11 Properties General
 @context window title
 %s: properties	%s: propriedades
 @context
@@ -893,20 +893,20 @@ First to share	Primeiro a compartilhar
 Advanced	Avançado
 @context
 
-# D12 Propriedades: aba Avançado
+# D12 Properties Advanced
 @context
 Web seeds	Web seeds
 Run a program	Executar um programa
 When this torrent finishes:	Quando este torrent terminar:
 
-# D13 Nova etiqueta
+# D13 New label
 @context window title
 New label	Nova etiqueta
 @context
 Name of the label:	Nome da etiqueta:
 There is already a label with this name.	Já existe uma etiqueta com este nome.
 
-# D14 Mensagens e janelas do sistema
+# D14 Messages and system windows
 @context file type
 Torrent files	Arquivos torrent
 @context
