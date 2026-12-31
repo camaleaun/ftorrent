@@ -6,18 +6,23 @@ import {
 
 const off = state(false);
 
-// Only the items of the torrent menu (M06) that open a window; the rest comes with the list.
+// Only the items of the torrent menu (M06) that open a window; the rest comes with the list. The menus of the
+// sidebar have no shortcut letters (M15).
 export function TorrentMenu() {
   return (
     <menu>
       <item onClick={openAddTorrent}>{__('Add torrent...')}</item>
       <item onClick={openFeed}>{__('Add feed...')}</item>
       <separator />
-      <item onClick={openNewLabel}>{__('New label...')}</item>
-      <item onClick={openTransferBar}>{__('Show the floating &transfer bar')}</item>
-      <item onClick={openRemove}>{_x('&Remove', 'action')}</item>
+      <menu title={_x('Label', 'column')}>
+        <item onClick={openNewLabel}>{__('New label...')}</item>
+      </menu>
+      <menu title={__('Advanced')}>
+        <item onClick={openTransferBar}>{__('Show the floating transfer bar')}</item>
+      </menu>
+      <item onClick={openRemove}>{_x('Remove', 'window title')}</item>
       <separator />
-      <item onClick={openProperties}>{__('Propert&ies')}</item>
+      <item onClick={openProperties}>{__('Properties')}</item>
     </menu>
   );
 }
