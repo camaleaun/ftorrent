@@ -22,6 +22,9 @@ for (const look of ['light', 'dark']) {
     drive('wait', '1500', 'dump', 'shot', join(folder, `main-${look}.bmp`));
     // An empty text picks the last of the buttons with just an icon: Preferences, after Add, Add link and Create.
     drive('click', '', 'title', 'Preferences', 'wait', '800', 'dump', 'shot', join(folder, `preferences-${look}.bmp`));
+    for (const page of ['Web access', 'Playback', 'Disk cache', 'Run a program']) {
+      drive('title', 'Preferences', 'tick', page, 'wait', '600', 'dump', 'shot', join(folder, `${page.replace(/ /g, '-')}-${look}.bmp`));
+    }
   } finally {
     child.kill();
   }
