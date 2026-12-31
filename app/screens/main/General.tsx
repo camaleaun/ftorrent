@@ -49,7 +49,7 @@ export default function General() {
             {column.map(([name, value]) => (
               <view class="m07-line">
                 <text class={i < 2 ? 'm07-name' : 'm07-short'}>{name}</text>
-                <text>{value}</text>
+                <text class="m07-bar">{value}</text>
               </view>
             ))}
           </view>
