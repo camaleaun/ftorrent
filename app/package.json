@@ -10,6 +10,7 @@
     "firewall": true,
     "languages": "../languages",
     "icon": "../assets/ftorrent-icon.svg",
+    "trayIcon": "../assets/ftorrent-tray.svg",
     "opens": [
       {
         "extension": "torrent",
