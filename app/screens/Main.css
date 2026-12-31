@@ -23,7 +23,7 @@
 .space { flex: 1; }
 .muted { color: muted-text; }
 
-/* The band color is a gray on macOS and the list color elsewhere: gray sidebar and white list on all three. */
+/* Gray sidebar and bands, white list, on all three: the gray is the band color on macOS and the window color elsewhere. */
 @only macos {
   .sidebar { background: field; }
   .head { background: field; }
@@ -31,7 +31,11 @@
 }
 @only linux {
   .pane { background: field; }
+  .head { background: window; }
+  .status { background: window; }
 }
 @only windows {
   .pane { background: field; }
+  .head { background: window; }
+  .status { background: window; }
 }

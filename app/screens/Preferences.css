@@ -23,8 +23,10 @@
 }
 @only linux {
   .sheet { background: field; }
+  .band { background: window; }
 }
 @only windows {
   .sheet { background: field; }
+  .band { background: window; }
 }
 .box { padding: 8px 12px; gap: 7px; }
