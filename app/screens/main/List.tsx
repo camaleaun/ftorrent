@@ -19,7 +19,7 @@ export default function List() {
     <view class="m05-block">
       <table class={samples.length ? 'm05-list' : 'm05-empty'} group={torrent} contextMenu={<TorrentMenu />}>
         <column width={220}>{__('Name')}</column>
-        <column width={44} align="end">{_x('Queue', 'column')}</column>
+        <column width={56} align="end">{_x('Queue', 'column')}</column>
         <column width={72} align="end">{__('Size')}</column>
         <column width={64} align="end">{_x('Done', 'column')}</column>
         <column width={100}>{__('Status')}</column>
@@ -33,8 +33,8 @@ export default function List() {
         <column width={76} align="end">{__('Ratio')}</column>
         <column width={112} align="end">{__('Availability')}</column>
         <column width={72}>{_x('Label', 'column')}</column>
-        <column width={120}>{_x('Added', 'date')}</column>
-        <column width={120}>{_x('Completed', 'date')}</column>
+        <column width={136}>{_x('Added', 'date')}</column>
+        <column width={136}>{_x('Completed', 'date')}</column>
         {samples.map((one) => <row value={one.id} cells={cells(one)} />)}
       </table>
       {samples.length === 0 && (

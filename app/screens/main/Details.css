@@ -12,13 +12,13 @@
 .m07-label { width: 170px; }
 .m07-bar { flex: 1; }
 .m07-value { width: 80px; }
-.m07-columns { flex-direction: row; gap: 24px; align-items: stretch; }
+.m07-columns { flex-direction: row; gap: 12px; align-items: stretch; }
 .m07-column { flex: 1; gap: 4px; align-items: stretch; }
-.m07-name { width: 140px; }
+.m07-name { width: 165px; }
 
 /* M12 */
 .m12-tab { flex: 1; padding: 6px 10px; gap: 4px; align-items: stretch; }
 .m12-line { flex-direction: row; gap: 8px; align-items: center; }
-.m12-graph { height: 70px; }
+.m12-graph { width: 600px; height: 70px; }
 .m12-down { color: #00b000; }
 .m12-up { color: #e03030; }

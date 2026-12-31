@@ -45,9 +45,9 @@ export function Peers({ sample }) {
         <column width={50} align="end">{raw('%')}</column>
         <column width={170} align="end">{__('Down speed')}</column>
         <column width={160} align="end">{__('Up speed')}</column>
-        <column width={64} align="end">{_x('Requests', 'column')}</column>
+        <column width={76} align="end">{_x('Requests', 'column')}</column>
         <column width={80} align="end">{_x('Uploaded', 'column')}</column>
-        <column width={80} align="end">{_x('Downloaded', 'column')}</column>
+        <column width={96} align="end">{_x('Downloaded', 'column')}</column>
         <column width={140} align="end">{_x('Peer speed', 'column')}</column>
         {sample.peerList.map((cells) => <row value={`p${cells[0]}`} cells={cells} />)}
       </table>
