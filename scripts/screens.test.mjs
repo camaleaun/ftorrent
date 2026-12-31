@@ -125,6 +125,19 @@ describe('given the app built from the screens', { skip: !forge && 'FORGE_DIR is
     assert.deepEqual(texts('files').filter(Boolean), ['normal']);
   });
 
+  it('when a torrent is picked, then its details fit the window as it opens, in Portuguese too', () => {
+    const [columns] = nodesOf(ir.root).filter((node) => node.classes.includes('m07-columns'));
+    const window = ir.root.style.width;
+    const beside = 169 + 20;  // the sidebar with its line, and the padding of the details
+    const last = window - beside - columns.children.slice(0, -1).reduce((sum, column) => sum + column.style.width + columns.style.gap, 0);
+    // The longest texts as macOS draws them: 'Velocidade de download:' and '36 conectados, 796 conhecidos'.
+    for (const column of columns.children.slice(0, -1)) for (const line of column.children) assert.ok(line.children[0].style.width >= 156);
+    for (const line of columns.children.at(-1).children) {
+      const room = last - line.children[0].style.width - line.style.gap;
+      assert.ok(room >= 200, `${room} px for the seeds`);
+    }
+  });
+
   it('when it is built for a system, then no invented torrent is in the screens', async () => {
     for (const target of ['macos', 'linux', 'windows']) assert.doesNotMatch(JSON.stringify(await load(app, target)), /Made-up|\.invalid/);
     assert.match(JSON.stringify(await load(app, 'web')), /Made-up/);

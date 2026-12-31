@@ -12,9 +12,9 @@
 .m07-label { width: 170px; }
 .m07-bar { flex: 1; }
 .m07-columns { flex-direction: row; gap: 8px; align-items: stretch; }
-.m07-column { width: 270px; gap: 4px; align-items: stretch; }
+.m07-column { width: 240px; gap: 4px; align-items: stretch; }
 .m07-last { flex: 1; gap: 4px; align-items: stretch; }
-.m07-name { width: 190px; }
+.m07-name { width: 160px; }
 .m07-short { width: 90px; }
 
 /* M12 */
