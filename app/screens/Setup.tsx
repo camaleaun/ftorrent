@@ -1,25 +1,16 @@
 // The first run: the language, the welcome and the warning about who sells the free program.
 // On Windows these are the installer; on macOS and Linux they show once, before the app, and end with the system options.
 import { __, sprintf } from 'forge';
-import { autostart, isDefault } from './settings.ts';
 import app from '../package.json' with { type: 'json' };
-import logo from '../icons/ftorrent.svg';
+import Page, { Header } from './setup/Page.tsx';
+import Licence from './setup/Licence.tsx';
+import Location from './setup/Location.tsx';
+import System from './setup/System.tsx';
+import { Installed, Installing, InstallFailed, PreviewWay, Removed, Removing, Updating } from './setup/Upcoming.tsx';
 import './Setup.css';
 
 // What people read: the release candidate suffix stays in the file names.
 const VERSION = app.version.split('-')[0];
-
-function Header({ title, subtitle }: { title: unknown; subtitle?: unknown }) {
-  return (
-    <view class="header">
-      <view class="titles">
-        <text class="title">{title}</text>
-        {subtitle ? <view class="subtitle-box"><text class="subtitle">{subtitle}</text></view> : null}
-      </view>
-      <icon class="logo" src={logo} />
-    </view>
-  );
-}
 
 function Language() {
   return (
@@ -52,6 +43,11 @@ function Welcome() {
       <view class="content">
         <text class="paragraph">{sprintf(__('fTorrent %s is ready. A few choices and you can start.'), VERSION)}</text>
         <text class="paragraph">Choose Next to see the options, or Cancel to leave everything as it is.</text>
+        <only web>
+          <PreviewWay to="updating">an older version is installed</PreviewWay>
+          <PreviewWay to="installed">this version is installed</PreviewWay>
+          <PreviewWay to="removing">fTorrent is being removed</PreviewWay>
+        </only>
       </view>
       <view class="line" />
       <view class="footer">
@@ -70,52 +66,15 @@ function Welcome() {
 }
 
 function Warning() {
+  const buttons = [
+    <button class="action" onClick={back}>&amp;Back</button>,
+    <button class="action" primary onClick={next}>&amp;Next</button>,
+  ];
   return (
-    <step id="warning">
-      <Header title={__('fTorrent is free')} subtitle={__('A project with open source code')} />
-      <view class="content">
-        <text class="paragraph">fTorrent costs nothing. If someone asked you to pay for it, or if this file came from another site, get it again from the project page.</text>
-        <link href="https://github.com/camaleaun/ftorrent">Open the project page</link>
-      </view>
-      <view class="line" />
-      <view class="footer">
-        <view class="space" />
-        <button class="action" onClick={back}>&amp;Back</button>
-        <only windows>
-          <button class="action" primary onClick={finish}>&amp;Install</button>
-        </only>
-        <except windows>
-          <button class="action" primary onClick={next}>&amp;Next</button>
-        </except>
-        <only windows>
-          <view class="apart" />
-        </only>
-        <button class="action" cancel onClick={quit}>Cancel</button>
-      </view>
-    </step>
-  );
-}
-
-// Not on Windows yet: the installer gets these boxes when the generator has them there.
-function System() {
-  return (
-    <step id="system">
-      <Header title={__('System')} />
-      <view class="content">
-        <checkbox checked={autostart}>Start with the computer</checkbox>
-        <checkbox checked={isDefault}>Open torrent files and magnet links with fTorrent</checkbox>
-      </view>
-      <view class="line" />
-      <view class="footer">
-        <view class="space" />
-        <button class="action" onClick={back}>&amp;Back</button>
-        <button class="action" primary onClick={finish}>&amp;Finish</button>
-        <only windows>
-          <view class="apart" />
-        </only>
-        <button class="action" cancel onClick={quit}>Cancel</button>
-      </view>
-    </step>
+    <Page id="warning" title={__('fTorrent is free')} subtitle={__('A project with open source code')} buttons={buttons}>
+      <text class="paragraph">fTorrent costs nothing. If someone asked you to pay for it, or if this file came from another site, get it again from the project page.</text>
+      <link href="https://github.com/camaleaun/ftorrent">Open the project page</link>
+    </Page>
   );
 }
 
@@ -132,9 +91,20 @@ export default function Setup() {
         <Language />
         <Welcome />
         <Warning />
-        <except windows>
-          <System />
-        </except>
+        <Licence />
+        <only windows web>
+          <Location />
+        </only>
+        <System />
+        <only web>
+          <Installing version={VERSION} />
+          <InstallFailed id="installFailed" version={VERSION} reason={sprintf(__('fTorrent could not be installed: %s'), 'Access is denied.')} />
+          <InstallFailed id="stillOpen" version={VERSION} reason={__('fTorrent is open. Close it and try again.')} />
+          <Updating version={VERSION} />
+          <Installed version={VERSION} />
+          <Removing />
+          <Removed />
+        </only>
       </steps>
     </window>
   );

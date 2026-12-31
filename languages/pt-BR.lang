@@ -236,6 +236,31 @@ Leave now? fTorrent will ask again next time.	Sair agora? O fTorrent vai pergunt
 Welcome	Boas-vindas
 Choose Next to see the options, or Cancel to leave everything as it is.	Escolha Avançar para ver as opções, ou Cancelar para deixar tudo como está.
 &Open without installing	&Abrir sem instalar
+Please read the licence before you go on.	Leia a licença antes de continuar.
+Choose I accept if you agree with it.	Escolha Aceito se você concorda com ela.
+Where to install	Onde instalar
+Program folder	Pasta do programa
+fTorrent goes to the folder of the programs of this computer, for everyone who uses it.	O fTorrent vai para a pasta de programas deste computador, para todos que o usam.
+Create a Quick Launch shortcut	Criar atalho na Inicialização Rápida
+System options	Opções do sistema
+Windows options	Opções do Windows
+Allow incoming connections in the Windows firewall (asks for an administrator)	Permitir conexões de entrada no firewall do Windows (pede um administrador)
+Open .btsearch files with fTorrent	Abrir arquivos .btsearch com o fTorrent
+You can change these options later in the preferences.	Dá para mudar estas opções depois, nas preferências.
+Installing...	Instalando...
+fTorrent could not be installed: %s	Não foi possível instalar o fTorrent: %s
+fTorrent is open. Close it and try again.	O fTorrent está aberto. Feche-o e tente de novo.
+Update fTorrent %s to %s?	Atualizar o fTorrent %s para %s?
+&Update	At&ualizar
+&Open	&Abrir
+&Remove	&Remover
+fTorrent %s is already installed	O fTorrent %s já está instalado
+&Reinstall	&Reinstalar
+Remove fTorrent?	Remover o fTorrent?
+Your downloads stay where they are.	Os seus downloads continuam onde estão.
+Also delete the settings and the list of torrents	Apagar também as configurações e a lista de torrents
+fTorrent was removed	O fTorrent foi removido
+The firewall exception was not removed, because it needs an administrator.	A exceção no firewall não foi removida, porque isso precisa de um administrador.
 fTorrent %s is ready. A few choices and you can start.	O fTorrent %s está pronto. Faltam só algumas escolhas.
 fTorrent is free	O fTorrent é gratuito
 A project with open source code	Um projeto de código aberto

@@ -1,0 +1,10 @@
+.setup-groups { width: 553px; gap: 10px; align-items: stretch; }
+.setup-group { padding: 10px 12px; gap: 8px; align-items: start; }
+.setup-pair { flex-direction: row; gap: 9px; align-items: center; }
+.setup-folder { width: 400px; }
+.setup-note { white-space: normal; width: 505px; }
+.setup-bar { width: 553px; }
+
+@except windows {
+  .setup-groups { width: 541px; }
+}
