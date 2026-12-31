@@ -1,5 +1,5 @@
 // D01, Add torrent: where to save it and what is inside. No torrent is read yet, so the values are dashes and the list
-// of files is an empty area until there are tables.
+// of files is empty.
 import { __, _n, _x, choice, closeWindow, raw, sprintf, state } from 'forge';
 import './AddTorrent.css';
 
@@ -57,11 +57,10 @@ export default function AddTorrent() {
             <button enabled={off}>{_x('None', 'files')}</button>
           </view>
         </group>
-        <view class="d01-head gray-band">
-          <text class="d01-grow">Name</text>
-          <text class="d01-size">Size</text>
-        </view>
-        <view class="d01-list" />
+        <table class="d01-list">
+          <column width={380}>{__('Name')}</column>
+          <column width={90} align="end">{__('Size')}</column>
+        </table>
         <text>{sprintf(_n('%d file chosen', '%d files chosen', 0), 0)}</text>
       </view>
       <view class="d01-rule" />
