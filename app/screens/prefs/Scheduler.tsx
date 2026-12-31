@@ -5,7 +5,7 @@ import week from './week.svg';
 import './Scheduler.css';
 
 // Kept, but nothing uses them yet.
-const use = state(false, { save: 'useSchedule' });
+export const use = state(false, { save: 'useSchedule' });
 const upload = state(0, { min: 0, max: 1000000, save: 'scheduleUpload' });
 const download = state(0, { min: 0, max: 1000000, save: 'scheduleDownload' });
 const noDht = state(true, { save: 'scheduleNoDht' });

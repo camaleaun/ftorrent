@@ -1,5 +1,5 @@
 // D05, Feed rules: the rules and the history (D06), picked by the tabs. No rule is read or stored yet, and a handler
-// cannot add one, so the list holds the rule that Add would make and the table waits for tables.
+// cannot add one, so the list holds the rule that Add would make.
 import { __, _n, _x, choice, closeWindow, is, raw, sprintf, state } from 'forge';
 import FeedHistory from './FeedHistory.tsx';
 import './FeedRules.css';
@@ -30,8 +30,10 @@ export default function FeedRules() {
       <view class="d05-rule" />
       <view class="d05-body white-pane" visible={is(tab, 'rules')}>
         <view class="d05-side">
-          <radio row group={rule} value="new">{__('New rule')}</radio>
-          <view class="d05-space" />
+          <table class="d05-list" group={rule}>
+            <column width={150}>{''}</column>
+            <row value="new" cells={[__('New rule')]} />
+          </table>
           <view class="d05-line">
             <button class="d05-half" enabled={off}>Add</button>
             <button class="d05-half" enabled={off}>Delete</button>

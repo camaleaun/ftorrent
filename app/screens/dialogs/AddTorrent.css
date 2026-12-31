@@ -6,8 +6,6 @@
 .d01-grow { flex: 1; }
 .d01-space { flex: 1; }
 .d01-term { width: 90px; }
-.d01-head { flex-direction: row; height: 24px; padding: 4px 8px; gap: 8px; }
-.d01-size { width: 80px; }
 .d01-list { flex: 1; }
 .d01-rule { height: 1px; background: line; }
 .d01-footer { padding: 8px 9px; gap: 6px; align-items: stretch; }

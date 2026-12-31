@@ -10,6 +10,7 @@
 .d05-term { width: 130px; }
 .d05-long { width: 204px; }
 .d05-grow { flex: 1; }
+.d05-list { flex: 1; }
 .d05-half { flex: 1; }
 .d05-space { flex: 1; }
 .d05-footer { flex-direction: row; padding: 9px 12px; gap: 8px; }
