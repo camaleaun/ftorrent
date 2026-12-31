@@ -1,0 +1,7 @@
+.licence { width: 553px; flex: 1; padding: 8px 10px; gap: 8px; align-items: start; background: field; overflow: scroll; }
+.licence-text { white-space: normal; width: 510px; }
+
+@except windows {
+  .licence { width: 541px; padding: 10px 12px; border-radius: 6px; }
+  .licence-text { width: 500px; }
+}

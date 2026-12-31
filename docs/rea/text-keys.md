@@ -265,6 +265,31 @@ The names in the first column, such as `action.pause`, are only for these docume
 | installer.associate | `Open torrent files and magnet links with fTorrent` |  | Associations |
 | installer.install | `&Install` |  | Button that installs |
 | installer.language_failed | `The language could not be downloaded. Try again?` |  | The download failed |
+| installer.licence_read | `Please read the licence before you go on.` |  | Under the title of the licence |
+| installer.licence_agree | `Choose I accept if you agree with it.` |  | Below the licence |
+| installer.where | `Where to install` |  | Title of the page of the folder |
+| installer.program_folder | `Program folder` |  | Group of the folder |
+| installer.for_everyone | `fTorrent goes to the folder of the programs of this computer, for everyone who uses it.` |  | Windows, while the folder cannot be chosen |
+| installer.quick_launch | `Create a Quick Launch shortcut` |  | Box of the page of the folder |
+| installer.system_options | `System options` |  | Title of the page of the options |
+| installer.windows_options | `Windows options` |  | Group of the firewall |
+| installer.firewall | `Allow incoming connections in the Windows firewall (asks for an administrator)` |  | Box of the firewall exception |
+| installer.search_files | `Open .btsearch files with fTorrent` |  | Association |
+| installer.later | `You can change these options later in the preferences.` |  | Below the options of the system |
+| installer.installing | `Installing...` |  | While it installs |
+| installer.failed | `fTorrent could not be installed: %s` |  | The value is the reason, in the words of the system |
+| installer.still_open | `fTorrent is open. Close it and try again.` |  | The program cannot be replaced while it runs |
+| installer.update_question | `Update fTorrent %s to %s?` |  | The values are the installed version and the new one |
+| installer.update | `&Update` |  | Button that updates |
+| installer.open | `&Open` |  | Button that opens what is installed |
+| installer.remove | `&Remove` |  | Button that removes the program |
+| installer.already | `fTorrent %s is already installed` |  | The value is the version |
+| installer.reinstall | `&Reinstall` |  | Button that installs the same version again |
+| installer.remove_question | `Remove fTorrent?` |  | Title before removing |
+| installer.downloads_stay | `Your downloads stay where they are.` |  | Before updating or removing |
+| installer.delete_settings | `Also delete the settings and the list of torrents` |  | Box before removing, off |
+| installer.removed | `fTorrent was removed` |  | Title after removing |
+| installer.firewall_stays | `The firewall exception was not removed, because it needs an administrator.` |  | After removing without an administrator |
 
 ## Buttons shared by the windows
 
