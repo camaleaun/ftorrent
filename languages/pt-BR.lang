@@ -20,7 +20,7 @@ E&xit	&Sair
 Show &toolbar	Mostrar barra de &ferramentas
 Show &details	Mostrar &detalhes
 Show status &bar	Mostrar barra de &status
-Show side&bar	Mostrar barra &lateral
+Show s&idebar	Mostrar barra &lateral
 When transfers &end	&Quando as transferências acabarem
 
 # Help menu
@@ -205,7 +205,6 @@ Language	Idioma
 Privacy	Privacidade
 Check this every time fTorrent opens	Conferir isso sempre que o fTorrent abrir
 Offer test versions too	Oferecer também versões de teste
-Send detailed information when checking for updates (always anonymous)	Enviar informações detalhadas ao procurar atualizações (sempre anônimas)
 Language:	Idioma:
 Same as Windows	O mesmo do Windows
 Start with Windows	Iniciar com o Windows
@@ -262,3 +261,657 @@ Browse...	Procurar...
 
 @context window title
 Preferences	Preferências
+
+# M02 Barra de menus
+@context
+&Narrow toolbar	Barra de ferramentas &estreita
+&Compact sidebar	Barra lateral &compacta
+Icons &on the tabs	Ícones nas &abas
+fTorrent &website	&Página do fTorrent
+&Languages...	&Idiomas...
+@context when done
+Do nothing	Não fazer nada
+Close fTorrent after the downloads	Fechar o fTorrent depois dos downloads
+Close fTorrent after everything	Fechar o fTorrent depois de tudo
+Hibernate after the downloads	Hibernar depois dos downloads
+Hibernate after everything	Hibernar depois de tudo
+Sleep after the downloads	Suspender depois dos downloads
+Sleep after everything	Suspender depois de tudo
+Restart the computer after the downloads	Reiniciar o computador depois dos downloads
+Restart the computer after everything	Reiniciar o computador depois de tudo
+Shut down the computer after the downloads	Desligar o computador depois dos downloads
+Shut down the computer after everything	Desligar o computador depois de tudo
+@context
+%s in one minute. Cancel?	%s em um minuto. Cancelar?
+Show searc&h pane	Mostrar painel de &busca
+fTorrent &help	A&juda do fTorrent
+&Frequently asked questions	Perguntas &frequentes
+Fo&rums	Fór&uns
+
+# M03 Barra de ferramentas
+@context
+Search the web...	Buscar na web...
+@context accessible name
+Choose the search engine	Escolher o buscador
+@context
+
+# M05 Lista de torrents
+@context
+Nothing here yet. Add a torrent file or a magnet link to begin.	Nada aqui ainda. Adicione um arquivo torrent ou um link magnet para começar.
+@context time left
+%dd %dh	%dd %dh
+%dh %dm	%dh %dm
+%dm %ds	%dm %ds
+@context
+
+# M06 Menu de contexto do torrent
+@context
+Op&en the web page	Abrir a página &web
+Ad&vanced	Ava&nçado
+Clear the &bans	Limpar os &bloqueios
+Clear the &peers	Limpar os &peers
+Change the &folder...	Mudar a p&asta...
+Show the floating &transfer bar	Mostrar a barra &flutuante
+
+# M07 Aba Geral
+@context
+Transfer	Transferência
+Time elapsed:	Tempo decorrido:
+Time remaining:	Tempo que falta:
+Downloaded:	Baixado:
+Download speed:	Velocidade de download:
+Uploaded:	Enviado:
+Upload speed:	Velocidade de upload:
+Discarded:	Descartado:
+Seeds:	Seeds:
+Peers:	Peers:
+Copies available:	Cópias disponíveis:
+%s connected, %s known	%s conectados, %s conhecidos
+Choose a torrent to see its details.	Escolha um torrent para ver os detalhes.
+Folder:	Pasta:
+Total size:	Tamanho total:
+Identifier:	Identificador:
+
+# M08 Aba Trackers
+@context column
+Next update	Próxima atualização
+Downloaded	Baixado
+@context
+[Local discovery]	[Descoberta local]
+[Peer exchange]	[Troca de peers]
+@context tracker
+Working	Funcionando
+Updating...	Atualizando...
+Not contacted yet	Ainda sem contato
+Turned off	Desligado
+@context
+Add trackers...	Adicionar trackers...
+Remove the tracker	Remover o tracker
+
+# M09 Aba Peers
+@context column
+Address	Endereço
+Program	Programa
+Flags	Sinais
+Requests	Pedidos
+Peer speed	Velocidade do peer
+@context
+Nobody is connected right now.	Ninguém está conectado agora.
+
+# M10 Aba Partes
+@context column
+Piece	Parte
+Blocks	Blocos
+Progress	Andamento
+@context blocks
+Completed	Completos
+@context column
+Mode	Modo
+@context mode
+fast	rápido
+slow	lento
+@context
+
+# M11 Aba Arquivos
+@context column
+Path	Caminho
+Pieces	Partes
+Map	Mapa
+Priority	Prioridade
+@context priority
+Do not download	Não baixar
+@context
+
+# M12 Aba Velocidade
+@context
+Show:	Mostrar:
+Interval:	Intervalo:
+@context graph
+Download and upload	Download e upload
+Download	Download
+Upload	Upload
+Disk	Disco
+Data cap	Limite de dados
+History	Histórico
+Protocol cost	Custo do protocolo
+uTP delay	Atraso do uTP
+@context
+%d second	%d segundo	%d segundos
+%d minute	%d minuto	%d minutos
+One square: %s	Um quadro: %s
+Time, in steps of %s	Tempo, em passos de %s
+
+# M13 Aba Registro
+@context
+Log &peers	Registrar &peers
+Log &errors	Registrar &erros
+Log de&tails	Registrar de&talhes
+&Copy	&Copiar
+&Save to a file...	&Gravar em um arquivo...
+C&lear the log	&Limpar o registro
+fTorrent %s started	O fTorrent %s abriu
+Log DHT &nodes	Registrar os &nós da DHT
+Log DHT &items	Registrar os &itens da DHT
+Log &memory use	Registrar o uso de &memória
+
+# M14 Barra de status
+@context
+DHT: connecting	DHT: conectando
+DHT: %d node (updating)	DHT: %d nó (atualizando)	DHT: %d nós (atualizando)
+Use the &scheduler	Usar o &agendador
+Use &DHT	Usar a &DHT
+
+# M15 Menus de contexto da barra lateral
+@context
+Update the feed	Atualizar o feed
+Turn off the feed	Desligar o feed
+Edit the feed...	Editar o feed...
+Delete the feed...	Excluir o feed...
+Clear the feed history	Limpar o histórico do feed
+
+# M16 Visão dos feeds
+@context
+No feeds yet. Add one from the File menu.	Nenhum feed ainda. Adicione um pelo menu Arquivo.
+@context column
+Feed	Feed
+Published	Publicado em
+@context
+Download this item	Baixar este item
+
+# M17 Bandeja e saída
+@context
+&Show fTorrent	&Mostrar o fTorrent
+&Pause all	&Pausar todos
+&Resume all	&Continuar todos
+%s is complete	%s terminou
+Close fTorrent? The transfers stop until you open it again.	Fechar o fTorrent? As transferências param até você abrir de novo.
+
+# M18 Painel de busca na web
+@context
+Search the web	Buscar na web
+The results open in your browser.	Os resultados abrem no seu navegador.
+There is no search engine yet. Add one in the preferences.	Ainda não há buscador. Adicione um nas preferências.
+
+# M19 Barra flutuante
+@context accessible name
+Progress of %s	Andamento de %s
+@context
+
+# P00 Moldura e árvore de páginas
+@context page
+Web access	Acesso web
+Playback	Reprodução
+Interface extras	Extras da interface
+Disk cache	Cache de disco
+Run a program	Executar um programa
+@context
+Type a whole number from %d to %d.	Digite um número inteiro de %d a %d.
+
+# P01 Geral
+@context
+While downloading	Ao baixar
+More languages...	Mais idiomas...
+Same as the system	O mesmo do sistema
+Open torrent files with fTorrent	Abrir arquivos torrent com o fTorrent
+Open magnet links with fTorrent	Abrir links magnet com o fTorrent
+Shortcut that hides fTorrent:	Atalho que esconde o fTorrent:
+Ask for a password to show it again:	Pedir uma senha para mostrar de novo:
+Clear the history...	Limpar o histórico...
+Add %s to the name of unfinished files	Acrescentar %s ao nome dos arquivos incompletos
+Reserve the space on the disk first	Reservar antes o espaço no disco
+Keep the computer awake during transfers	Manter o computador acordado durante as transferências
+Send details with the update check: version and system (anonymous)	Enviar detalhes ao procurar atualizações: versão e sistema (anônimo)
+Install IPv6/Teredo	Instalar IPv6/Teredo
+IPv6 already works on this computer.	O IPv6 já funciona neste computador.
+
+# P02 Interface
+@context
+Lists and questions	Listas e perguntas
+Tray icon	Ícone na bandeja
+When a torrent is added	Quando um torrent é adicionado
+Double click	Clique duplo
+Ask before removing torrents	Perguntar antes de remover torrents
+Ask before removing trackers	Perguntar antes de remover trackers
+Ask before closing fTorrent	Perguntar antes de fechar o fTorrent
+Shade every other row	Sombrear uma linha sim, outra não
+Speed in the window title	Velocidade no título da janela
+Speed limits in the status bar	Limites de velocidade na barra de status
+More levels of file priority	Mais níveis de prioridade dos arquivos
+Closing keeps fTorrent in the tray	Fechar mantém o fTorrent na bandeja
+Minimizing sends it to the tray	Minimizar envia para a bandeja
+Always show the icon	Sempre mostrar o ícone
+Open with a single click	Abrir com um só clique
+Show notifications	Mostrar avisos
+A click always brings the window to the front	Um clique sempre traz a janela para a frente
+Add without starting	Adicionar sem iniciar
+Bring the window to the front	Trazer a janela para a frente
+Show the files before adding	Mostrar os arquivos antes de adicionar
+While sharing:	Enquanto compartilha:
+While downloading:	Enquanto baixa:
+@context double click
+Show the properties	Mostrar as propriedades
+Start or stop	Iniciar ou parar
+Open the folder	Abrir a pasta
+@context
+
+# P03 Pastas
+@context
+Downloaded files	Arquivos baixados
+Torrent files	Arquivos torrent
+Save new downloads in:	Salvar downloads novos em:
+Move finished downloads to:	Mover downloads concluídos para:
+Add the label to the folder	Acrescentar a etiqueta à pasta
+Only if they are in the default folder	Só se estiverem na pasta padrão
+Keep the torrent files in:	Guardar os arquivos torrent em:
+Move the torrent files of finished downloads to:	Mover os arquivos torrent dos concluídos para:
+Add the torrents that appear in:	Adicionar os torrents que aparecerem em:
+Delete them after adding	Apagar depois de adicionar
+@context accessible name
+Choose a folder	Escolher uma pasta
+@context
+This folder does not exist or cannot be written to.	Esta pasta não existe ou não aceita gravação.
+
+# P04 Conexão
+@context
+Incoming connections	Conexões de entrada
+Proxy	Proxy
+Privacy with the proxy	Privacidade com o proxy
+Port:	Porta:
+Choose another port	Escolher outra porta
+Open the port with UPnP	Abrir a porta com UPnP
+Open the port with NAT-PMP	Abrir a porta com NAT-PMP
+Use a different port each time	Usar uma porta diferente a cada vez
+Allow in the Windows firewall	Permitir no firewall do Windows
+Type:	Tipo:
+@context proxy
+None	Nenhum
+@context
+Address:	Endereço:
+Sign in to the proxy	Entrar com usuário no proxy
+User:	Usuário:
+Password:	Senha:
+Look up names through the proxy	Procurar nomes pelo proxy
+Connect to peers through the proxy	Conectar a peers pelo proxy
+Never look up names on this computer	Nunca procurar nomes neste computador
+Turn off what could identify you	Desligar o que poderia identificar você
+Refuse connections that the proxy cannot carry	Recusar conexões que o proxy não consegue levar
+
+# P05 Banda
+@context
+Upload	Upload
+Download	Download
+What counts	O que conta
+Connections	Conexões
+Another upload limit when nothing is downloading:	Outro limite de upload quando nada está baixando:
+Count the cost of the protocol in the limits	Contar o custo do protocolo nos limites
+Limit uTP connections too	Limitar também as conexões uTP
+Stop transfers while I use the computer	Parar as transferências enquanto uso o computador
+Connections in total:	Conexões no total:
+Connections for each torrent:	Conexões por torrent:
+Uploads at once for each torrent:	Envios ao mesmo tempo por torrent:
+Allow more uploads when there is speed left over	Permitir mais envios quando sobrar velocidade
+
+# P06 BitTorrent
+@context
+Finding people	Encontrar pessoas
+Encryption	Criptografia
+Use DHT	Usar DHT
+Use DHT in new torrents	Usar DHT em torrents novos
+Find people in the local network	Encontrar pessoas na rede local
+Limit the speed in the local network too	Limitar também a velocidade na rede local
+Exchange peers	Trocar peers
+Ask trackers for the totals	Pedir os totais aos trackers
+Use uTP	Usar uTP
+Use UDP trackers	Usar trackers UDP
+Address to tell the trackers:	Endereço para informar aos trackers:
+@context encryption
+Off	Desligada
+Preferred	Preferida
+Required	Obrigatória
+@context
+Accept incoming connections without encryption	Aceitar conexões de entrada sem criptografia
+
+# P07 Limite de dados
+@context
+Limit the data in a period	Limitar os dados em um período
+Limit	Limite
+Used in the period	Usado no período
+Amount:	Quantidade:
+Period:	Período:
+Count:	Contar:
+@context cap
+Uploads	Envios
+Downloads	Downloads
+Both	Os dois
+@context
+Total:	Total:
+Clear the count	Zerar a contagem
+The data limit was reached. Transfers are stopped.	O limite de dados foi atingido. As transferências estão paradas.
+
+# P08 Fila
+@context
+At the same time	Ao mesmo tempo
+How long to share	Até quando compartilhar
+When the goal is reached	Quando a meta é atingida
+Active torrents:	Torrents ativos:
+Active downloads:	Downloads ativos:
+Minimum ratio (%):	Proporção mínima (%):
+Minimum time (minutes):	Tempo mínimo (minutos):
+Sharing comes before downloading	Compartilhar vem antes de baixar
+Limit the upload to (0: stop):	Limitar o upload a (0: parar):
+
+# P09 Agendador
+@context
+Use the schedule	Usar o agendamento
+Week	Semana
+Limited hours	Horas limitadas
+@context schedule
+Full speed	Velocidade total
+Limited	Limitado
+Stopped	Parado
+Only share	Só compartilhar
+@context
+Upload limit (kB/s):	Limite de upload (kB/s):
+Download limit (kB/s):	Limite de download (kB/s):
+Turn off DHT in the stopped hours	Desligar a DHT nas horas paradas
+@context day
+Mon	Seg
+Tue	Ter
+Wed	Qua
+Thu	Qui
+Fri	Sex
+Sat	Sáb
+Sun	Dom
+@context
+%s, %s: %s	%s, %s: %s
+
+# P10 Acesso web
+@context
+Allow control from a web browser	Permitir controle por um navegador
+Sign in	Entrada
+Access	Acesso
+Guest account, only to look:	Conta de convidado, só para ver:
+Use another port:	Usar outra porta:
+Only from these addresses (separated by commas):	Só destes endereços (separados por vírgula):
+Anyone on your network can try to sign in. Do not open this port to the internet.	Qualquer pessoa na sua rede pode tentar entrar. Não abra esta porta para a internet.
+
+# P11 Reprodução
+@context
+Play files from fTorrent	Tocar arquivos pelo fTorrent
+Player	Player
+Use the player of the system	Usar o player do sistema
+%1 is the place of the file in the command.	%1 é o lugar do arquivo no comando.
+
+# P12 Avançado
+@context
+These options can break fTorrent. Change them only if you know what they do.	Estas opções podem atrapalhar o fTorrent. Mude só se souber o que fazem.
+@context column
+Value	Valor
+@context
+Value:	Valor:
+@context option
+On	Ligado
+Off	Desligado
+@context
+Back to the default	Voltar ao padrão
+Set	Definir
+This option has no effect in this version.	Esta opção não tem efeito nesta versão.
+
+# P13 Avançado: extras da interface
+@context
+Speeds in the menus	Velocidades nos menus
+Labels that are always there	Etiquetas sempre presentes
+Choose the values (separated by commas)	Escolher os valores (separados por vírgula)
+Upload:	Upload:
+Download:	Download:
+Separated by |	Separadas por |
+Search engines (one per line: name|address)	Buscadores (um por linha: nome|endereço)
+Line %d is not a name and an https address.	A linha %d não é um nome e um endereço https.
+
+# P14 Avançado: cache de disco
+@context
+Writing	Escrita
+Reading	Leitura
+The cache keeps data in memory so that the disk works less. fTorrent usually decides the size by itself.	O cache guarda dados na memória para o disco trabalhar menos. O fTorrent costuma decidir o tamanho sozinho.
+Choose the size (MB):	Escolher o tamanho (MB):
+Give the memory back when it is not needed	Devolver a memória quando não precisar dela
+Keep writes in the cache	Guardar as escritas no cache
+Write waiting data every 2 minutes	Gravar os dados parados a cada 2 minutos
+Write finished pieces at once	Gravar logo as partes completas
+Keep reads in the cache	Guardar as leituras no cache
+Not while the upload is slow	Não enquanto o upload estiver lento
+Drop old data	Descartar dados antigos
+Grow when the cache is too small	Crescer quando o cache for pequeno demais
+Do not use the Windows cache for writes	Não usar o cache do Windows nas escritas
+Do not use the Windows cache for reads	Não usar o cache do Windows nas leituras
+
+# P15 Avançado: executar um programa
+@context
+When a torrent finishes:	Quando um torrent terminar:
+When a torrent changes state:	Quando um torrent mudar de estado:
+You can use these marks in the command:	Você pode usar estas marcas no comando:
+@context run
+name of the file, if there is only one	nome do arquivo, se houver só um
+folder of the files	pasta dos arquivos
+name of the torrent	nome do torrent
+state, as a number	estado, em número
+label	etiqueta
+tracker	tracker
+text of the status	texto da situação
+identifier in hexadecimal	identificador em hexadecimal
+@context
+The state adds these numbers: started 1, checking 2, start after checking 4, checked 8, error 16, paused 32, automatic 64, loaded 128	O estado soma estes números: iniciado 1, conferindo 2, iniciar depois de conferir 4, conferido 8, erro 16, pausado 32, automático 64, carregado 128
+
+# D01 Adicionar torrent
+@context
+Label:	Etiqueta:
+Name:	Nome:
+Size:	Tamanho:
+Date:	Data:
+%s (free on the disk: %s)	%s (livre no disco: %s)
+Advanced...	Avançado...
+Do not show this window again	Não mostrar esta janela de novo
+There is not enough space on the disk.	Não há espaço suficiente no disco.
+This torrent is already in the list.	Este torrent já está na lista.
+Reading the magnet link...	Lendo o link magnet...
+
+# D02 Adicionar por link
+@context window title
+Add from a link	Adicionar por link
+@context
+This is not a torrent address or a magnet link.	Isto não é um endereço de torrent nem um link magnet.
+The file could not be downloaded: %s	Não foi possível baixar o arquivo: %s
+The link does not use HTTPS. Download it anyway?	O link não usa HTTPS. Baixar mesmo assim?
+
+# D03 Adicionar e editar feed
+@context window title
+Add a feed	Adicionar um feed
+Edit the feed	Editar o feed
+@context
+Feed	Feed
+Downloads	Downloads
+Feed address:	Endereço do feed:
+Name to show:	Nome para mostrar:
+Let me choose what to download	Deixar que eu escolha o que baixar
+Download everything that appears	Baixar tudo o que aparecer
+Skip episodes I already have	Pular episódios que já tenho
+
+# D04 Criar torrent
+@context
+Add a file...	Adicionar um arquivo...
+Add a folder...	Adicionar uma pasta...
+Files to skip:	Arquivos a pular:
+Torrent	Torrent
+Options	Opções
+Keep the order of the files	Manter a ordem dos arquivos
+Creating the torrent...	Criando o torrent...
+The torrent could not be created: %s	Não foi possível criar o torrent: %s
+Stop creating the torrent?	Parar de criar o torrent?
+
+# D05 Regras dos feeds: aba Regras
+@context window title
+Feed rules	Regras dos feeds
+@context tab
+Rules	Regras
+@context
+Rule	Regra
+Add	Adicionar
+Delete	Excluir
+New rule	Nova regra
+Contains:	Contém:
+Does not contain:	Não contém:
+Save in:	Salvar em:
+Feed:	Feed:
+@context feeds
+All	Todos
+@context
+Quality:	Qualidade:
+@context quality
+Any	Qualquer
+@context
+Episodes, such as 1x12-14:	Episódios, como 1x12-14:
+Compare with the original name	Comparar com o nome original
+Do not start by itself	Não iniciar sozinho
+Put first in the queue when added	Colocar no início da fila ao adicionar
+Skip repeated episodes	Pular episódios repetidos
+Wait between downloads:	Espera entre downloads:
+@context wait
+None	Nenhuma
+Download only once	Baixar só uma vez
+@context
+%d hour	%d hora	%d horas
+%d week	%d semana	%d semanas
+%d month	%d mês	%d meses
+Start again	Recomeçar
+Label for the new torrents:	Etiqueta dos torrents novos:
+
+# D06 Regras dos feeds: aba Histórico
+@context tab
+History	Histórico
+@context column
+Item	Item
+Downloaded on	Baixado em
+@context
+Nothing was downloaded by the rules yet.	Nada foi baixado pelas regras ainda.
+
+# D07 Guia de velocidade
+@context window title
+Speed guide	Guia de velocidade
+@context
+Two steps to a good connection	Dois passos para uma boa conexão
+Speed	Velocidade
+Network	Rede
+Upload speed of your connection:	Velocidade de upload da sua conexão:
+Keep the current values	Manter os valores atuais
+%s kbit/s	%s kbit/s
+%s Mbit/s	%s Mbit/s
+What fTorrent will use	O que o fTorrent vai usar
+Upload limit:	Limite de upload:
+Upload slots:	Envios ao mesmo tempo:
+Port (0: any):	Porta (0: qualquer):
+Open the port automatically (recommended)	Abrir a porta automaticamente (recomendado)
+Test the port	Testar a porta
+Save and close	Salvar e fechar
+The port is open.	A porta está aberta.
+The port is closed. Other people cannot reach you.	A porta está fechada. Outras pessoas não conseguem chegar até você.
+Test location:	Local do teste:
+The test uses Measurement Lab, a service of other people. It receives your IP address and makes the results public.	O teste usa o Measurement Lab, um serviço de terceiros. Ele recebe o seu endereço IP e torna os resultados públicos.
+Testing the speed...	Testando a velocidade...
+
+# D08 Estatísticas
+@context window title
+Statistics	Estatísticas
+@context
+Transfers	Transferências
+Connections now	Conexões agora
+Sent since fTorrent opened:	Enviado desde que o fTorrent abriu:
+Received since fTorrent opened:	Recebido desde que o fTorrent abriu:
+Sent today:	Enviado hoje:
+Received today:	Recebido hoje:
+In the last 31 days:	Nos últimos 31 dias:
+Sent in total:	Enviado no total:
+Received in total:	Recebido no total:
+Ratio in total:	Proporção no total:
+Time open in total:	Tempo aberto no total:
+Torrents added:	Torrents adicionados:
+Times opened:	Vezes aberto:
+Last opened:	Última abertura:
+Incoming:	De entrada:
+Outgoing:	De saída:
+Connecting with uTP:	Conectando com uTP:
+Connecting with TCP:	Conectando com TCP:
+Half open:	Meio abertas:
+Greeting:	Em apresentação:
+
+# D09 Sobre
+@context window title
+About fTorrent	Sobre o fTorrent
+@context
+Version %s	Versão %s
+A small BitTorrent program, made with forge.	Um programa pequeno de BitTorrent, feito com o forge.
+Free and open source, under the MIT licence.	Livre e de código aberto, sob a licença MIT.
+Website	Página
+
+# D10 Confirmações
+@context window title
+Remove	Remover
+@context
+
+# D11 Propriedades: aba Geral
+@context window title
+%s: properties	%s: propriedades
+@context
+Trackers (an empty line between groups)	Trackers (uma linha vazia entre os grupos)
+Limits for this torrent	Limites deste torrent
+Upload speed (0: default):	Velocidade de upload (0: padrão):
+Download speed (0: default):	Velocidade de download (0: padrão):
+Uploads at once (0: default):	Envios ao mesmo tempo (0: padrão):
+Use another goal for this torrent	Usar outra meta para este torrent
+Other options	Outras opções
+First to share	Primeiro a compartilhar
+@context tab
+Advanced	Avançado
+@context
+
+# D12 Propriedades: aba Avançado
+@context
+Web seeds	Web seeds
+Run a program	Executar um programa
+When this torrent finishes:	Quando este torrent terminar:
+
+# D13 Nova etiqueta
+@context window title
+New label	Nova etiqueta
+@context
+Name of the label:	Nome da etiqueta:
+There is already a label with this name.	Já existe uma etiqueta com este nome.
+
+# D14 Mensagens e janelas do sistema
+@context file type
+Torrent files	Arquivos torrent
+@context
+This file is not a valid torrent: %s	Este arquivo não é um torrent válido: %s
+The file could not be opened: %s	Não foi possível abrir o arquivo: %s
+fTorrent is up to date.	O fTorrent está atualizado.
+Version %s is available. Open the page to download it?	A versão %s está disponível. Abrir a página para baixar?
+The updates could not be checked: %s	Não foi possível procurar atualizações: %s

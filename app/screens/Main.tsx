@@ -1,5 +1,5 @@
 // The main window with nothing in it yet: the regions of docs/rea/main-window.md. The toolbar, the list and the tabs
-// only show what they will be; they answer when forge has toolbar buttons, lists and tabs.
+// only show what they will be, but for the toolbar buttons that open a window.
 import { __, _x, openWindow, raw, sprintf, state } from 'forge';
 import add from '../icons/add.svg';
 import addUrl from '../icons/add-url.svg';
@@ -21,6 +21,11 @@ import feeds from '../icons/feeds.svg';
 import './Main.css';
 
 const off = state(false);
+// Named, one each: a handler takes the name of its function.
+const openAddTorrent = () => openWindow('add');
+const openAddLink = () => openWindow('addLink');
+const openCreateTorrent = () => openWindow('create');
+const openPreferences = () => openWindow('preferences');
 
 export default function Main() {
   return (
@@ -36,12 +41,12 @@ export default function Main() {
         <view class="space" />
       </view>
       <view class="split" />
-      <view class="pane">
+      <view class="pane white-pane">
         <view class="toolbar">
-          <button class="tool" icon={add} enabled={off} />
-          <button class="tool" icon={addUrl} enabled={off} />
+          <button class="tool" icon={add} onClick={openAddTorrent} />
+          <button class="tool" icon={addUrl} onClick={openAddLink} />
           <view class="gap" />
-          <button class="tool" icon={create} enabled={off} />
+          <button class="tool" icon={create} onClick={openCreateTorrent} />
           <view class="gap" />
           <button class="tool" icon={remove} enabled={off} />
           <view class="gap" />
@@ -52,11 +57,11 @@ export default function Main() {
           <button class="tool" icon={moveUp} enabled={off} />
           <button class="tool" icon={moveDown} enabled={off} />
           <view class="gap" />
-          <button class="tool" icon={preferences} onClick={() => openWindow('preferences')} />
+          <button class="tool" icon={preferences} onClick={openPreferences} />
           <view class="space" />
         </view>
         <view class="rule" />
-        <view class="head">
+        <view class="head gray-band">
           <text class="name">Name</text>
           <text class="narrow">{_x('Queue', 'column')}</text>
           <text class="cell">Size</text>
@@ -82,7 +87,7 @@ export default function Main() {
         </view>
         <view class="details" />
         <view class="rule" />
-        <view class="status">
+        <view class="status gray-band">
           <view class="space" />
           <text>DHT: off</text>
           <text>{sprintf(_x('D: %s/s T: %s', 'download'), '0.0 kB', '0 B')}</text>

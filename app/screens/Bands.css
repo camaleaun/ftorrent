@@ -1,0 +1,16 @@
+/*
+ * The gray bands of every screen: list header, status bar, title band of a page and footer of a window. In light
+ * mode they are gray and the content is white, on the three systems: the band color is the field color on macOS
+ * and the window color elsewhere, where the content around them takes the field color.
+ */
+@only macos {
+  .gray-band { background: field; }
+}
+@only linux {
+  .gray-band { background: window; }
+  .white-pane { background: field; }
+}
+@only windows {
+  .gray-band { background: window; }
+  .white-pane { background: field; }
+}

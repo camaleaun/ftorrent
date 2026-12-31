@@ -20,7 +20,7 @@ for (const look of ['light', 'dark']) {
   };
   try {
     drive('wait', '1500', 'dump', 'shot', join(folder, `main-${look}.bmp`));
-    // The only button of the toolbar that answers: the last one with just an icon.
+    // An empty text picks the last of the buttons with just an icon: Preferences, after Add, Add link and Create.
     drive('click', '', 'title', 'Preferences', 'wait', '800', 'dump', 'shot', join(folder, `preferences-${look}.bmp`));
   } finally {
     child.kill();
