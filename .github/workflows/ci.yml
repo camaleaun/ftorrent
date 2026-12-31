@@ -10,7 +10,7 @@ permissions:
 
 env:
   # The forge commit the app is built with: change it on purpose, so a build can be repeated.
-  FORGE_REF: eadd50c110bcf21cf63d7789a3d8e7ef0af4644a
+  FORGE_REF: 3fc41e88a3cd55f6aacc4bee28771abffdb79ada
 
 jobs:
   build:
@@ -22,7 +22,7 @@ jobs:
           - { os: windows-11-arm, target: windows, name: windows-arm64 }
     runs-on: ${{ matrix.os }}
     env:
-      _CL_: /D_USE_STD_VECTOR_ALGORITHMS=0
+      _CL_: -D_USE_STD_VECTOR_ALGORITHMS=0
       _LINK_: /MAP:${{ github.workspace }}\ftorrent.map
     steps:
       - uses: actions/checkout@v4
