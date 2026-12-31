@@ -11,11 +11,20 @@
     "languages": "../languages",
     "icon": "../assets/ftorrent-icon.svg",
     "opens": [
-      { "extension": "torrent", "type": "application/x-bittorrent", "name": "BitTorrent file" },
-      { "scheme": "magnet" }
+      {
+        "extension": "torrent",
+        "type": "application/x-bittorrent",
+        "name": "BitTorrent file"
+      },
+      {
+        "scheme": "magnet"
+      }
     ],
     "i18n": {
       "allowUnused": true
+    },
+    "windows": {
+      "compress": "lzms"
     }
   }
 }
