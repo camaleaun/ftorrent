@@ -1,8 +1,10 @@
-import { _x, raw } from 'forge';
+import { __, _x, quit, raw } from 'forge';
 import './App.css';
 import './screens/Bands.css';
 import Main from './screens/Main.tsx';
 import MenuBar from './screens/main/MenuBar.tsx';
+import { openAddTorrent, openPreferences } from './screens/main/view.ts';
+import { closeToTray } from './screens/prefs/Interface.tsx';
 import QuitQuestion from './screens/main/QuitQuestion.tsx';
 import Preferences from './screens/Preferences.tsx';
 import Setup from './screens/Setup.tsx';
@@ -53,6 +55,14 @@ export default function App() {
   return (
     <window title={raw('fTorrent 2.2.1')}>
       <MenuBar />
+      <tray closeToTray={closeToTray}>
+        <item role="show">{__('&Show fTorrent')}</item>
+        <separator />
+        <item onClick={openAddTorrent}>{__('&Add torrent...')}</item>
+        <item onClick={openPreferences}>{__('&Preferences...')}</item>
+        <separator />
+        <item onClick={quit}>{__('E&xit')}</item>
+      </tray>
       <Main />
     </window>
   );

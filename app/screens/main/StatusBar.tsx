@@ -1,16 +1,15 @@
 // M14, the status bar: DHT, download and upload, each with its right-click menu.
-import { __, _n, _x, not, sprintf, state } from 'forge';
+import { __, _n, _x, not, sprintf } from 'forge';
 import { dht } from '../prefs/BitTorrent.tsx';
+import { use } from '../prefs/Scheduler.tsx';
 import { DownMenu, UpMenu } from './menus.tsx';
 import { statusBar } from './view.ts';
 import './StatusBar.css';
 
-const off = state(false);
-
 function DhtMenu() {
   return (
     <menu>
-      <item enabled={off}>{__('Use the &scheduler')}</item>
+      <item checked={use}>{__('Use the &scheduler')}</item>
       <item checked={dht}>{__('Use &DHT')}</item>
     </menu>
   );

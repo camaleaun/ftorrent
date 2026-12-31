@@ -12,7 +12,7 @@ const speedInTitle = state(false, { save: 'speedInTitle' });
 const limitsInStatus = state(false, { save: 'limitsInStatus' });
 const finePriority = state(false, { save: 'finePriority' });
 
-const closeToTray = state(true, { save: 'closeToTray' });
+export const closeToTray = state(true, { save: 'closeToTray' });
 const minimizeToTray = state(false, { save: 'minimizeToTray' });
 const alwaysIcon = state(true, { save: 'alwaysTrayIcon' });
 const singleClick = state(false, { save: 'traySingleClick' });
