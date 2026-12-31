@@ -10,7 +10,7 @@ permissions:
 
 env:
   # The forge commit the app is built with: change it on purpose, so a build can be repeated.
-  FORGE_REF: ef519c91896f43e521228cf2a38ed41715f4d37a
+  FORGE_REF: 35144c0e75cd8e9b15f445fec32870e06c53f5d0
 
 jobs:
   build:
@@ -47,3 +47,21 @@ jobs:
           files=(dist/*.dmg dist/*.zip dist/*.exe dist/*.deb dist/*.rpm dist/*.tar.gz dist/*.snap)
           node scripts/size.mjs "${files[@]}" | tee size.md
           cat size.md >> "$GITHUB_STEP_SUMMARY"
+      # Pictures of the screens of the Windows app, to be looked at.
+      - if: matrix.name == 'windows-x86_64'
+        uses: actions/checkout@v4
+        with:
+          repository: camaleaun/forge
+          ref: ${{ env.FORGE_REF }}
+          path: forge-probe
+      - if: matrix.name == 'windows-x86_64'
+        shell: cmd
+        run: |
+          for /f "usebackq tokens=*" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath`) do call "%%i\VC\Auxiliary\Build\vcvars64.bat"
+          cl /nologo /EHsc forge-probe\test\gen\fixtures\win_probe.cpp user32.lib gdi32.lib /Fe:probe.exe
+          for %%f in (dist\*.exe) do node scripts\capture.mjs "%%f" probe.exe captures
+      - if: matrix.name == 'windows-x86_64'
+        uses: actions/upload-artifact@v4
+        with:
+          name: captures-windows
+          path: captures/*.bmp
