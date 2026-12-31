@@ -40,6 +40,14 @@ describe('given the downloaded files of a release', () => {
     assert.match(result.stdout, /c\.AppImage .*reported only/);
   });
 
+  it('when the Windows arm64 download passes its own smaller ceiling, then it fails', () => {
+    const name = 'ftorrent-2.2.1-windows-arm64.exe';
+    assert.equal(measure({ [name]: 345169 }).status, 0);
+    const result = measure({ [name]: 345170 });
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, /windows-arm64\.exe is 1 byte over 345,169/);
+  });
+
   it('when there is nothing to measure, then it fails instead of passing silently', () => {
     assert.equal(measure({}).status, 1);
   });
