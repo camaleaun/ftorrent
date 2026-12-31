@@ -1,4 +1,5 @@
 // The pages of the preferences, in the order of the list: one file each.
+import { choice } from 'forge';
 import General, { title as generalTitle } from './General.tsx';
 import Interface, { title as interfaceTitle } from './Interface.tsx';
 import Folders, { title as foldersTitle } from './Folders.tsx';
@@ -14,6 +15,9 @@ import Advanced, { title as advancedTitle } from './Advanced.tsx';
 import InterfaceExtras, { title as interfaceExtrasTitle } from './InterfaceExtras.tsx';
 import DiskCache, { title as diskCacheTitle } from './DiskCache.tsx';
 import RunProgram, { title as runProgramTitle } from './RunProgram.tsx';
+
+// The page on screen. Not saved: picking one is not a change to apply.
+export const page = choice('general');
 
 export const pages = [
   { id: 'general', title: generalTitle, Page: General },
