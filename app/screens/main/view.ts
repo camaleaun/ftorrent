@@ -48,10 +48,8 @@ export const stop = call('stop');
 export const moveUp = call('moveUp');
 export const moveDown = call('moveDown');
 
-// Removing is about the torrent picked now, even if another is picked while the question is open. The condition is made
-// here, out of the handler: a call() written inside one is done right there, whatever the condition says.
-const askOrRemove = when(askRemoveTorrents, () => openWindow('confirmRemove'), call('remove'));
+// Removing is about the torrent picked now, even if another is picked while the question is open.
 export const removeTorrent = () => {
   call('askRemove');
-  askOrRemove();
+  when(askRemoveTorrents, () => openWindow('confirmRemove'), call('remove'));
 };

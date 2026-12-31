@@ -87,6 +87,17 @@ describe('given the app built from the screens', { skip: !forge && 'FORGE_DIR is
     }
   });
 
+  it('when a menu item would only toggle a state that nothing uses, then it is off', () => {
+    const all = [ir.root, ...ir.windows.map((window) => window.root)].flatMap(nodesOf);
+    const used = new Set([
+      ...all.flatMap((node) => [node.visibleBy, node.enabledBy, node.kind !== 'item' && node.checked]),
+      ...ir.flags.flatMap((flag) => [flag.derived?.of ?? [], flag.autostart || flag.associate ? flag.id : []].flat()),
+      ...ir.handlers.flatMap((handler) => handler.effects.map((effect) => effect.flag)),
+    ]);
+    const idle = all.filter((node) => node.kind === 'item' && node.checked && !used.has(node.checked) && said(node.enabledBy) !== false);
+    assert.deepEqual(idle.map((node) => node.content.text ?? node.content.value), []);
+  });
+
   it('when the question about removing is answered, then Yes keeps the option and removes, and No only closes', () => {
     const window = ir.windows.find((one) => one.name === 'confirmRemove').root;
     const nodes = nodesOf(window);

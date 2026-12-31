@@ -8,6 +8,7 @@
     "displayName": "fTorrent",
     "appId": "io.github.camaleaun.ftorrent",
     "firewall": true,
+    "uninstall": true,
     "native": [
       {
         "file": "native/simulation.cpp",

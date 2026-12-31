@@ -1,11 +1,11 @@
 // M02, the menu bar (docs/rea/main-window.md, Title and menus), without the apps pane.
 import { __, _x, choice, is, state } from 'forge';
 import {
-  details, openAbout, openAddLink, openAddTorrent, openCreateTorrent, openFeed, openFeedRules, openMessages,
+  details, off, openAbout, openAddLink, openAddTorrent, openCreateTorrent, openFeed, openFeedRules, openMessages,
   openPreferences, openQuit, openSpeedGuide, openStatistics, searchRow, sidebar, statusBar, toolbar,
 } from './view.ts';
 
-// Kept, but nothing uses them yet.
+// Nothing uses these yet, so their items are off.
 const narrow = state(false, { save: 'narrowToolbar' });
 const compact = state(false, { save: 'compactSidebar' });
 const tabIcons = state(true, { save: 'tabIcons' });
@@ -49,13 +49,13 @@ export default function MenuBar() {
         <item shortcut="F6" checked={statusBar}>{__('Show status &bar')}</item>
         <item shortcut="F7" checked={sidebar}>{__('Show s&idebar')}</item>
         <item shortcut="F8" checked={searchRow}>{__('Show searc&h pane')}</item>
-        <item shortcut="F11" checked={narrow}>{__('&Narrow toolbar')}</item>
-        <item shortcut="F12" checked={compact}>{__('&Compact sidebar')}</item>
+        <item shortcut="F11" enabled={off} checked={narrow}>{__('&Narrow toolbar')}</item>
+        <item shortcut="F12" enabled={off} checked={compact}>{__('&Compact sidebar')}</item>
         <separator />
-        <item checked={tabIcons}>{__('Icons &on the tabs')}</item>
+        <item enabled={off} checked={tabIcons}>{__('Icons &on the tabs')}</item>
         <separator />
         <menu title={__('When transfers &end')}>
-          {whenDoneItems.map(([value, text]) => <item checked={is(whenDone, value)}>{text}</item>)}
+          {whenDoneItems.map(([value, text]) => <item enabled={off} checked={is(whenDone, value)}>{text}</item>)}
         </menu>
       </menu>
       <menu title={_x('&Help', 'menu')}>

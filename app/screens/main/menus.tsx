@@ -36,8 +36,8 @@ function TorrentItems() {
         <item enabled={off} checked={is(priority, 'normal')}>{_x('&Normal', 'priority')}</item>
         <item enabled={off} checked={is(priority, 'low')}>{_x('&Low', 'priority')}</item>
         <separator />
-        <LimitMenu enabled={off} limit={rowDown} title={__('&Download limit')} />
-        <LimitMenu enabled={off} limit={rowUp} title={__('&Upload limit')} />
+        <LimitMenu limit={rowDown} title={__('&Download limit')} />
+        <LimitMenu limit={rowUp} title={__('&Upload limit')} />
       </menu>
       <separator />
       <item enabled={hasPick} onClick={removeTorrent}>{_x('&Remove', 'action')}</item>
@@ -104,12 +104,13 @@ const down = choice('0', { save: 'quickDownLimit' });
 const up = choice('0', { save: 'quickUpLimit' });
 const speeds = [25, 40, 45, 50, 55, 60, 75, 100, 150, 200, 250, 500, 750, 1000];
 
-function LimitMenu({ limit, title, enabled }) {
+// Nothing limits the speed yet, so the values are off.
+function LimitMenu({ limit, title }) {
   return (
     <menu title={title}>
-      <item enabled={enabled} checked={is(limit, '0')}>{_x('Unlimited', 'speed')}</item>
+      <item enabled={off} checked={is(limit, '0')}>{_x('Unlimited', 'speed')}</item>
       <separator />
-      {speeds.map((speed) => <item enabled={enabled} checked={is(limit, `${speed}`)}>{raw(`${speed} kB/s`)}</item>)}
+      {speeds.map((speed) => <item enabled={off} checked={is(limit, `${speed}`)}>{raw(`${speed} kB/s`)}</item>)}
     </menu>
   );
 }

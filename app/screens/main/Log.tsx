@@ -11,9 +11,9 @@ const line = choice('none');
 function LogMenu() {
   return (
     <menu>
-      <item checked={peers}>{__('Log &peers')}</item>
-      <item checked={errors}>{__('Log &errors')}</item>
-      <item checked={verbose}>{__('Log de&tails')}</item>
+      <item enabled={off} checked={peers}>{__('Log &peers')}</item>
+      <item enabled={off} checked={errors}>{__('Log &errors')}</item>
+      <item enabled={off} checked={verbose}>{__('Log de&tails')}</item>
       <separator />
       <item enabled={off}>{__('&Copy')}</item>
       <item enabled={off}>{__('&Save to a file...')}</item>

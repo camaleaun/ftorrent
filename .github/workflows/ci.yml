@@ -10,7 +10,7 @@ permissions:
 
 env:
   # The forge commit the app is built with: change it on purpose, so a build can be repeated.
-  FORGE_REF: 7fe8a7903140048d0aeba3bde83c460486517c4f
+  FORGE_REF: 2590c921b5b7561644d50a85e8ae4e223b5ebe0f
 
 jobs:
   build:
@@ -29,8 +29,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Test the scripts
-        run: node --test scripts/size.test.mjs
+      # For the tests of the screens, and the probe that takes the pictures below.
+      - uses: actions/checkout@v4
+        with:
+          repository: camaleaun/forge
+          ref: ${{ env.FORGE_REF }}
+          path: forge
+      - name: Test the scripts, the screens and the simulation
+        run: node --test scripts/size.test.mjs scripts/screens.test.mjs scripts/simulation.test.mjs
+        env:
+          FORGE_DIR: forge
       # The .msi and the AppImage are not made: on Windows the .exe is the download and installs itself.
       - uses: camaleaun/forge-action@f8e7c41bdb0ee4fa16989d7406a82ec901f6de72 # v1.5.0
         with:
@@ -49,16 +57,10 @@ jobs:
           cat size.md >> "$GITHUB_STEP_SUMMARY"
       # Pictures of the screens of the Windows app, to be looked at.
       - if: matrix.name == 'windows-x86_64'
-        uses: actions/checkout@v4
-        with:
-          repository: camaleaun/forge
-          ref: ${{ env.FORGE_REF }}
-          path: forge-probe
-      - if: matrix.name == 'windows-x86_64'
         shell: cmd
         run: |
           for /f "usebackq tokens=*" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath`) do call "%%i\VC\Auxiliary\Build\vcvars64.bat"
-          cl /nologo /std:c++20 /EHsc forge-probe\test\gen\fixtures\win_probe.cpp user32.lib gdi32.lib /Fe:probe.exe
+          cl /nologo /std:c++20 /EHsc forge\test\gen\fixtures\win_probe.cpp user32.lib gdi32.lib /Fe:probe.exe
           for %%f in (dist\*.exe) do node scripts\capture.mjs "%%f" probe.exe captures
       - if: matrix.name == 'windows-x86_64'
         uses: actions/upload-artifact@v4
