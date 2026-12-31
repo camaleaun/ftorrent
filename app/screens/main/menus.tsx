@@ -25,8 +25,8 @@ function TorrentItems() {
       <item enabled={canPause}>{_x('&Pause', 'action')}</item>
       <item enabled={canPause}>{_x('S&top', 'action')}</item>
       <separator />
-      <item enabled={off}>{__('Move &up')}</item>
-      <item enabled={off}>{__('Move dow&n')}</item>
+      <item enabled={canPause}>{__('Move &up')}</item>
+      <item enabled={canPause}>{__('Move dow&n')}</item>
       <menu title={_x('&Label', 'action')}>
         <item enabled={picked} onClick={openNewLabel}>{__('New label...')}</item>
       </menu>

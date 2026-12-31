@@ -58,7 +58,7 @@ export default function Main() {
             <column width={300}>{__('Name')}</column>
             <column width={150}>{_x('Feed', 'column')}</column>
             <column width={130}>{_x('Published', 'column')}</column>
-            <column width={110}>{__('Status')}</column>
+            <column width={260}>{__('Status')}</column>
           </table>
           <view class="m01-note">
             <text>{__('No feeds yet. Add one from the File menu.')}</text>

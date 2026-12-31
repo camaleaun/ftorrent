@@ -23,11 +23,11 @@ export default function General({ sample }) {
       </view>
       <text>{__('Transfer')}</text>
       <view class="m07-columns">
-        {columns.map((column) => (
-          <view class="m07-column">
+        {columns.map((column, i) => (
+          <view class={i < 2 ? 'm07-column' : 'm07-last'}>
             {column.map(([name, value]) => (
               <view class="m07-line">
-                <text class="m07-name">{name}</text>
+                <text class={i < 2 ? 'm07-name' : 'm07-short'}>{name}</text>
                 <text>{value}</text>
               </view>
             ))}

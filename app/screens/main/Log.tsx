@@ -1,6 +1,6 @@
-// M13: the lines of the log, with its menu. Only the line of this start is here.
+// M13: the lines of the log, with its menu. There is no log yet: release candidates show one invented line.
 import { __, choice, raw, sprintf, state } from 'forge';
-import { version } from '../sample.ts';
+import { samples, version } from '../sample.ts';
 import { off } from './view.ts';
 
 const peers = state(false);
@@ -32,7 +32,7 @@ export default function Log() {
     <table class="m07-table" group={line} contextMenu={<LogMenu />}>
       <column width={170} />
       <column width={500} />
-      <row value="start" cells={['[2026-12-31 09:00:00]', sprintf(__('fTorrent %s started'), version)]} />
+      {samples.length > 0 && <row value="start" cells={['[2026-12-31 09:00:00]', sprintf(__('fTorrent %s started'), version)]} />}
     </table>
   );
 }

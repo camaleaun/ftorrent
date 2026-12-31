@@ -8,7 +8,7 @@
 .m05-block { flex: 1; gap: 0; align-items: stretch; }
 .m05-list { flex: 1; }
 /* Without torrents, only the header, and the line that says how to begin. */
-.m05-empty { height: 24px; }
+.m05-empty { height: 40px; }
 .m05-note { padding: 16px; }
 .m16-head { height: 24px; }
 .m01-block { gap: 0; align-items: stretch; }

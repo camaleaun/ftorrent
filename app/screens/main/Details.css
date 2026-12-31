@@ -12,9 +12,11 @@
 .m07-label { width: 170px; }
 .m07-bar { flex: 1; }
 .m07-value { width: 80px; }
-.m07-columns { flex-direction: row; gap: 12px; align-items: stretch; }
-.m07-column { flex: 1; gap: 4px; align-items: stretch; }
-.m07-name { width: 165px; }
+.m07-columns { flex-direction: row; gap: 8px; align-items: stretch; }
+.m07-column { width: 270px; gap: 4px; align-items: stretch; }
+.m07-last { flex: 1; gap: 4px; align-items: stretch; }
+.m07-name { width: 190px; }
+.m07-short { width: 90px; }
 
 /* M12 */
 .m12-tab { flex: 1; padding: 6px 10px; gap: 4px; align-items: stretch; }
